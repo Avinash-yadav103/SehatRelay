@@ -1,0 +1,16 @@
+00:00 CareFolio / SehatRelay
+00:14 The wider application
+00:24 1 / Capture the visit story
+00:35 Voice input / Review before insertion
+00:47 2 / Open the ASHA visit workspace
+00:57 Voice option / Installed Wispr Flow
+01:08 3 / Generate and inspect the sample note
+01:19 4 / Review every field
+01:32 5 / Save a draft
+01:41 6 / Confirm the referral
+01:50 Referral submitted
+01:57 7 / Open the clinician inbox
+02:05 Clinician / Read source and note
+02:14 8 / Acknowledge receipt
+02:24 Follow-up and closure
+02:33 Voice / Review / Relay

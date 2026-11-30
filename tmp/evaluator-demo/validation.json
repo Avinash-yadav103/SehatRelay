@@ -1,0 +1,423 @@
+{
+  "file": "D:\\Scaler Hackathon\\SehatRelay\\output\\video\\SehatRelay_Evaluator_Demo_Under_3_Minutes.mp4",
+  "duration": 166.043,
+  "bytes": 8234827,
+  "items": [
+    {
+      "id": "01",
+      "scene": "01-home",
+      "title": "CareFolio / SehatRelay",
+      "text": "Meet CareFolio, with SehatRelay voice visits. It helps a community health worker preserve a visit story, review the details and see whether a receiving clinician acknowledged the referral. This demonstration uses fictional information.",
+      "audio_duration": 13.696553287981859,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\01.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\01.mp4",
+      "duration": 14.066667,
+      "captions": [
+        [
+          0.04,
+          2.523009688723975,
+          "Meet CareFolio, with SehatRelay voice visits."
+        ],
+        [
+          2.523009688723975,
+          10.799708651137223,
+          "It helps a community health worker preserve a visit story, review the details and see whether a receiving clinician acknowledged"
+        ],
+        [
+          10.799708651137223,
+          11.627378547378548,
+          "the referral."
+        ],
+        [
+          11.627378547378548,
+          13.69655328798186,
+          "This demonstration uses fictional information."
+        ]
+      ],
+      "start": 0
+    },
+    {
+      "id": "02",
+      "scene": "02-roles",
+      "title": "The wider application",
+      "text": "CareFolio also has patient, doctor, researcher and government workspaces. These existing screens contain sample data. Let's focus on the complete referral journey.",
+      "audio_duration": 10.302448979591837,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\02.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\02.mp4",
+      "duration": 10.666016,
+      "captions": [
+        [
+          0.04,
+          4.238274582560297,
+          "CareFolio also has patient, doctor, researcher and government workspaces."
+        ],
+        [
+          4.238274582560297,
+          7.037124304267163,
+          "These existing screens contain sample data."
+        ],
+        [
+          7.037124304267163,
+          10.302448979591839,
+          "Let's focus on the complete referral journey."
+        ]
+      ],
+      "start": 14.066667
+    },
+    {
+      "id": "03",
+      "scene": "33-narrative",
+      "title": "1 / Capture the visit story",
+      "text": "On the homepage, I load the fictional Tara example. The original Hinglish narrative stays editable. Typing, pasted text and supported voice input use this same field.",
+      "audio_duration": 10.53750566893424,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\03.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\03.mp4",
+      "duration": 10.9,
+      "captions": [
+        [
+          0.04,
+          3.6737519623233914,
+          "On the homepage, I load the fictional Tara example."
+        ],
+        [
+          3.6737519623233914,
+          6.096253270538986,
+          "The original Hinglish narrative stays editable."
+        ],
+        [
+          6.096253270538986,
+          10.53750566893424,
+          "Typing, pasted text and supported voice input use this same field."
+        ]
+      ],
+      "start": 24.732683
+    },
+    {
+      "id": "04",
+      "scene": "34-voice",
+      "title": "Voice input / Review before insertion",
+      "text": "The microphone panel lets a user select a text field and recognition language, then review a transcript before inserting it. Here, we demonstrate the controls; live speech capture is not recorded.",
+      "audio_duration": 11.687029478458049,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\04.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\04.mp4",
+      "duration": 12.066667,
+      "captions": [
+        [
+          0.04,
+          7.554212566747129,
+          "The microphone panel lets a user select a text field and recognition language, then review a transcript before inserting it."
+        ],
+        [
+          7.554212566747129,
+          11.68702947845805,
+          "Here, we demonstrate the controls; live speech capture is not recorded."
+        ]
+      ],
+      "start": 35.632683
+    },
+    {
+      "id": "05",
+      "scene": "35-document",
+      "title": "2 / Open the ASHA visit workspace",
+      "text": "Review as a visit transfers that story into the workspace. I select the ASHA demo role. The workflow separates documenting, reviewing and handing off the visit.",
+      "audio_duration": 9.90766439909297,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\05.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\05.mp4",
+      "duration": 10.266667,
+      "captions": [
+        [
+          0.04,
+          3.8352555381126816,
+          "Review as a visit transfers that story into the workspace."
+        ],
+        [
+          3.8352555381126816,
+          6.11240886098029,
+          "I select the ASHA demo role."
+        ],
+        [
+          6.11240886098029,
+          9.907664399092972,
+          "The workflow separates documenting, reviewing and handing off the visit."
+        ]
+      ],
+      "start": 47.69935
+    },
+    {
+      "id": "06",
+      "scene": "36-wispr",
+      "title": "Voice option / Installed Wispr Flow",
+      "text": "Installed Wispr Flow is a separate text-entry option. This control focuses the field and explains the shortcut. It does not start Flow or receive its audio.",
+      "audio_duration": 9.687619047619048,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\06.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\06.mp4",
+      "duration": 10.066667,
+      "captions": [
+        [
+          0.04,
+          3.008498168498169,
+          "Installed Wispr Flow is a separate text-entry option."
+        ],
+        [
+          3.008498168498169,
+          6.348058608058609,
+          "This control focuses the field and explains the shortcut."
+        ],
+        [
+          6.348058608058609,
+          9.687619047619048,
+          "It does not start Flow or receive its audio."
+        ]
+      ],
+      "start": 57.966017
+    },
+    {
+      "id": "07",
+      "scene": "37-sunosure",
+      "title": "3 / Generate and inspect the sample note",
+      "text": "Generate structured note opens SunoSure review. This exact Tara sample uses predefined fields, not live AI. New narratives need manual entry or a configured AI provider.",
+      "audio_duration": 11.037324263038549,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\07.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\07.mp4",
+      "duration": 11.4,
+      "captions": [
+        [
+          0.04,
+          2.577844060701204,
+          "Generate structured note opens SunoSure review."
+        ],
+        [
+          2.577844060701204,
+          6.807584161869877,
+          "This exact Tara sample uses predefined fields, not live AI."
+        ],
+        [
+          6.807584161869877,
+          11.037324263038549,
+          "New narratives need manual entry or a configured AI provider."
+        ]
+      ],
+      "start": 68.032684
+    },
+    {
+      "id": "08",
+      "scene": "38-verification",
+      "title": "4 / Review every field",
+      "text": "I check each detail against the original source. Missing information, including symptom duration, stays unknown. I enter Demo PHC as the fictional receiving facility and verify all twelve fields.",
+      "audio_duration": 12.622358276643991,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\08.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\08.mp4",
+      "duration": 13.0,
+      "captions": [
+        [
+          0.04,
+          3.5109953866604116,
+          "I check each detail against the original source."
+        ],
+        [
+          3.5109953866604116,
+          6.5481163499882715,
+          "Missing information, including symptom duration, stays unknown."
+        ],
+        [
+          6.5481163499882715,
+          12.622358276643993,
+          "I enter Demo PHC as the fictional receiving facility and verify all twelve fields."
+        ]
+      ],
+      "start": 79.43268400000001
+    },
+    {
+      "id": "09",
+      "scene": "39-draft",
+      "title": "5 / Save a draft",
+      "text": "Continue to referral shows the handoff details. Save draft writes this fictional record to the local demo server and starts its timestamped timeline.",
+      "audio_duration": 8.352834467120182,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\09.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\09.mp4",
+      "duration": 8.733333,
+      "captions": [
+        [
+          0.04,
+          2.5699930986887516,
+          "Continue to referral shows the handoff details."
+        ],
+        [
+          2.5699930986887516,
+          8.352834467120182,
+          "Save draft writes this fictional record to the local demo server and starts its timestamped timeline."
+        ]
+      ],
+      "start": 92.43268400000001
+    },
+    {
+      "id": "10",
+      "scene": "40-confirm",
+      "title": "6 / Confirm the referral",
+      "text": "Review and submit opens a final confirmation. The worker checks the patient, receiving facility and referral reason before deliberately confirming submission.",
+      "audio_duration": 8.612698412698412,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\10.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\10.mp4",
+      "duration": 8.966667,
+      "captions": [
+        [
+          0.04,
+          2.8975661375661375,
+          "Review and submit opens a final confirmation."
+        ],
+        [
+          2.8975661375661375,
+          8.612698412698412,
+          "The worker checks the patient, receiving facility and referral reason before deliberately confirming submission."
+        ]
+      ],
+      "start": 101.16601700000001
+    },
+    {
+      "id": "11",
+      "scene": "41-submitted",
+      "title": "Referral submitted",
+      "text": "Submission saves the handoff and locks further worker edits. The app now shows that the referral is awaiting clinician review.",
+      "audio_duration": 7.1479818594104305,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\11.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\11.mp4",
+      "duration": 7.5,
+      "captions": [
+        [
+          0.04,
+          3.2385918367346935,
+          "Submission saves the handoff and locks further worker edits."
+        ],
+        [
+          3.2385918367346935,
+          7.1479818594104305,
+          "The app now shows that the referral is awaiting clinician review."
+        ]
+      ],
+      "start": 110.13268400000001
+    },
+    {
+      "id": "12",
+      "scene": "42-inbox",
+      "title": "7 / Open the clinician inbox",
+      "text": "I switch to the clinician demo role and open the same Tara referral. This role switch is for the prototype, not production authentication.",
+      "audio_duration": 7.962902494331066,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\12.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\12.mp4",
+      "duration": 8.333333,
+      "captions": [
+        [
+          0.04,
+          4.518162279404516,
+          "I switch to the clinician demo role and open the same Tara referral."
+        ],
+        [
+          4.518162279404516,
+          7.9629024943310664,
+          "This role switch is for the prototype, not production authentication."
+        ]
+      ],
+      "start": 117.63268400000001
+    },
+    {
+      "id": "13",
+      "scene": "43-clinician-source",
+      "title": "Clinician / Read source and note",
+      "text": "The clinician can read the original story beside the reviewed note. The source remains visible throughout the handoff, supporting a human review.",
+      "audio_duration": 8.087936507936508,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\13.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\13.mp4",
+      "duration": 8.466667,
+      "captions": [
+        [
+          0.04,
+          4.0639682539682545,
+          "The clinician can read the original story beside the reviewed note."
+        ],
+        [
+          4.0639682539682545,
+          8.087936507936508,
+          "The source remains visible throughout the handoff, supporting a human review."
+        ]
+      ],
+      "start": 125.96601700000001
+    },
+    {
+      "id": "14",
+      "scene": "44-acknowledgement",
+      "title": "8 / Acknowledge receipt",
+      "text": "I add a review note and click Acknowledge referral. The timeline records the clinician, status and timestamp, giving the worker visible confirmation that the handoff was received.",
+      "audio_duration": 10.112607709750566,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\14.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\14.mp4",
+      "duration": 10.466667,
+      "captions": [
+        [
+          0.04,
+          3.3975359032501893,
+          "I add a review note and click Acknowledge referral."
+        ],
+        [
+          3.3975359032501893,
+          10.112607709750568,
+          "The timeline records the clinician, status and timestamp, giving the worker visible confirmation that the handoff was received."
+        ]
+      ],
+      "start": 134.432684
+    },
+    {
+      "id": "15",
+      "scene": "46-closure",
+      "title": "Follow-up and closure",
+      "text": "Follow-up and closure add further entries to the same history. The record keeps the original narrative, reviewed note and status changes together.",
+      "audio_duration": 8.142766439909296,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\15.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\15.mp4",
+      "duration": 8.5,
+      "captions": [
+        [
+          0.04,
+          3.723075654504226,
+          "Follow-up and closure add further entries to the same history."
+        ],
+        [
+          3.723075654504226,
+          8.142766439909298,
+          "The record keeps the original narrative, reviewed note and status changes together."
+        ]
+      ],
+      "start": 144.899351
+    },
+    {
+      "id": "16",
+      "scene": "48-close",
+      "title": "Voice / Review / Relay",
+      "text": "That is SehatRelay: an original visit story, a human-reviewed note and an acknowledged referral. The prototype supports documentation and handoffs. It does not diagnose or make treatment decisions.",
+      "audio_duration": 12.217142857142857,
+      "audio_file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\16.wav",
+      "file": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\evaluator-demo\\16.mp4",
+      "duration": 12.6,
+      "captions": [
+        [
+          0.04,
+          6.128571428571429,
+          "That is SehatRelay: an original visit story, a human-reviewed note and an acknowledged referral."
+        ],
+        [
+          6.128571428571429,
+          8.737959183673471,
+          "The prototype supports documentation and handoffs."
+        ],
+        [
+          8.737959183673471,
+          12.217142857142859,
+          "It does not diagnose or make treatment decisions."
+        ]
+      ],
+      "start": 153.399351
+    }
+  ],
+  "chapters": 16,
+  "av_difference": 0.04365100000001121,
+  "decode_check": "passed"
+}

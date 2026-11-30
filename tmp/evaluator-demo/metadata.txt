@@ -1,0 +1,84 @@
+;FFMETADATA1
+title=SehatRelay - Evaluator Demo Under Three Minutes
+artist=CareFolio / SehatRelay
+comment=Edited synthetic-data demonstration. English voiceover uses Microsoft Zira. Voice input controls are shown without a live microphone test. Tara uses predefined sample fields.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=14067
+title=CareFolio / SehatRelay
+[CHAPTER]
+TIMEBASE=1/1000
+START=14067
+END=24733
+title=The wider application
+[CHAPTER]
+TIMEBASE=1/1000
+START=24733
+END=35633
+title=1 / Capture the visit story
+[CHAPTER]
+TIMEBASE=1/1000
+START=35633
+END=47699
+title=Voice input / Review before insertion
+[CHAPTER]
+TIMEBASE=1/1000
+START=47699
+END=57966
+title=2 / Open the ASHA visit workspace
+[CHAPTER]
+TIMEBASE=1/1000
+START=57966
+END=68033
+title=Voice option / Installed Wispr Flow
+[CHAPTER]
+TIMEBASE=1/1000
+START=68033
+END=79433
+title=3 / Generate and inspect the sample note
+[CHAPTER]
+TIMEBASE=1/1000
+START=79433
+END=92433
+title=4 / Review every field
+[CHAPTER]
+TIMEBASE=1/1000
+START=92433
+END=101166
+title=5 / Save a draft
+[CHAPTER]
+TIMEBASE=1/1000
+START=101166
+END=110133
+title=6 / Confirm the referral
+[CHAPTER]
+TIMEBASE=1/1000
+START=110133
+END=117633
+title=Referral submitted
+[CHAPTER]
+TIMEBASE=1/1000
+START=117633
+END=125966
+title=7 / Open the clinician inbox
+[CHAPTER]
+TIMEBASE=1/1000
+START=125966
+END=134433
+title=Clinician / Read source and note
+[CHAPTER]
+TIMEBASE=1/1000
+START=134433
+END=144899
+title=8 / Acknowledge receipt
+[CHAPTER]
+TIMEBASE=1/1000
+START=144899
+END=153399
+title=Follow-up and closure
+[CHAPTER]
+TIMEBASE=1/1000
+START=153399
+END=165999
+title=Voice / Review / Relay

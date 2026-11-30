@@ -1,0 +1,169 @@
+1
+00:00:00,040 --> 00:00:02,523
+Meet CareFolio, with SehatRelay voice visits.
+
+2
+00:00:02,523 --> 00:00:10,800
+It helps a community health worker preserve a visit story, review the details and see whether
+a receiving clinician acknowledged
+
+3
+00:00:10,800 --> 00:00:11,627
+the referral.
+
+4
+00:00:11,627 --> 00:00:13,697
+This demonstration uses fictional information.
+
+5
+00:00:14,107 --> 00:00:18,305
+CareFolio also has patient, doctor, researcher and government workspaces.
+
+6
+00:00:18,305 --> 00:00:21,104
+These existing screens contain sample data.
+
+7
+00:00:21,104 --> 00:00:24,369
+Let's focus on the complete referral journey.
+
+8
+00:00:24,773 --> 00:00:28,406
+On the homepage, I load the fictional Tara example.
+
+9
+00:00:28,406 --> 00:00:30,829
+The original Hinglish narrative stays editable.
+
+10
+00:00:30,829 --> 00:00:35,270
+Typing, pasted text and supported voice input use this same field.
+
+11
+00:00:35,673 --> 00:00:43,187
+The microphone panel lets a user select a text field and recognition language, then review a
+transcript before inserting it.
+
+12
+00:00:43,187 --> 00:00:47,320
+Here, we demonstrate the controls; live speech capture is not recorded.
+
+13
+00:00:47,739 --> 00:00:51,535
+Review as a visit transfers that story into the workspace.
+
+14
+00:00:51,535 --> 00:00:53,812
+I select the ASHA demo role.
+
+15
+00:00:53,812 --> 00:00:57,607
+The workflow separates documenting, reviewing and handing off the visit.
+
+16
+00:00:58,006 --> 00:01:00,975
+Installed Wispr Flow is a separate text-entry option.
+
+17
+00:01:00,975 --> 00:01:04,314
+This control focuses the field and explains the shortcut.
+
+18
+00:01:04,314 --> 00:01:07,654
+It does not start Flow or receive its audio.
+
+19
+00:01:08,073 --> 00:01:10,611
+Generate structured note opens SunoSure review.
+
+20
+00:01:10,611 --> 00:01:14,840
+This exact Tara sample uses predefined fields, not live AI.
+
+21
+00:01:14,840 --> 00:01:19,070
+New narratives need manual entry or a configured AI provider.
+
+22
+00:01:19,473 --> 00:01:22,944
+I check each detail against the original source.
+
+23
+00:01:22,944 --> 00:01:25,981
+Missing information, including symptom duration, stays unknown.
+
+24
+00:01:25,981 --> 00:01:32,055
+I enter Demo PHC as the fictional receiving facility and verify all twelve fields.
+
+25
+00:01:32,473 --> 00:01:35,003
+Continue to referral shows the handoff details.
+
+26
+00:01:35,003 --> 00:01:40,786
+Save draft writes this fictional record to the local demo server and starts its timestamped
+timeline.
+
+27
+00:01:41,206 --> 00:01:44,064
+Review and submit opens a final confirmation.
+
+28
+00:01:44,064 --> 00:01:49,779
+The worker checks the patient, receiving facility and referral reason before deliberately
+confirming submission.
+
+29
+00:01:50,173 --> 00:01:53,371
+Submission saves the handoff and locks further worker edits.
+
+30
+00:01:53,371 --> 00:01:57,281
+The app now shows that the referral is awaiting clinician review.
+
+31
+00:01:57,673 --> 00:02:02,151
+I switch to the clinician demo role and open the same Tara referral.
+
+32
+00:02:02,151 --> 00:02:05,596
+This role switch is for the prototype, not production authentication.
+
+33
+00:02:06,006 --> 00:02:10,030
+The clinician can read the original story beside the reviewed note.
+
+34
+00:02:10,030 --> 00:02:14,054
+The source remains visible throughout the handoff, supporting a human review.
+
+35
+00:02:14,473 --> 00:02:17,830
+I add a review note and click Acknowledge referral.
+
+36
+00:02:17,830 --> 00:02:24,545
+The timeline records the clinician, status and timestamp, giving the worker visible
+confirmation that the handoff was received.
+
+37
+00:02:24,939 --> 00:02:28,622
+Follow-up and closure add further entries to the same history.
+
+38
+00:02:28,622 --> 00:02:33,042
+The record keeps the original narrative, reviewed note and status changes together.
+
+39
+00:02:33,439 --> 00:02:39,528
+That is SehatRelay: an original visit story, a human-reviewed note and an acknowledged
+referral.
+
+40
+00:02:39,528 --> 00:02:42,137
+The prototype supports documentation and handoffs.
+
+41
+00:02:42,137 --> 00:02:45,616
+It does not diagnose or make treatment decisions.

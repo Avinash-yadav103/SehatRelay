@@ -1,0 +1,19 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1600
+PlayResY: 900
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,23,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,-1,0,0,0,100,100,0,0,1,0,0,7,30,30,9,1
+Style: Label,Segoe UI,18,&H00E8CAD4,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,9,30,30,12,1
+Style: Caption,Segoe UI,26,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,2,50,50,12,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:14.07,Title,,0,0,0,,CareFolio / SehatRelay
+Dialogue: 1,0:00:00.00,0:00:14.07,Label,,0,0,0,,Synthetic demo / CareFolio
+Dialogue: 0,0:00:00.04,0:00:02.52,Caption,,0,0,0,,Meet CareFolio, with SehatRelay voice visits.
+Dialogue: 0,0:00:02.52,0:00:10.80,Caption,,0,0,0,,It helps a community health worker preserve a visit story, review the details and see whether a receiving\Nclinician acknowledged
+Dialogue: 0,0:00:10.80,0:00:11.63,Caption,,0,0,0,,the referral.
+Dialogue: 0,0:00:11.63,0:00:13.70,Caption,,0,0,0,,This demonstration uses fictional information.

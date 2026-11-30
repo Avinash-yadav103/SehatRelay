@@ -1,0 +1,184 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\Scaler Hackathon\SehatRelay\tmp\evaluator-demo\assembled.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : SehatRelay - Evaluator Demo Under Three Minutes
+    artist          : CareFolio / SehatRelay
+    encoder         : Lavf62.12.101
+    comment         : Edited synthetic-data demonstration. English voiceover uses Microsoft Zira. Voice input controls are shown without a live microphone test. Tara uses predefined sample fields.
+  Duration: 00:02:46.02, start: 0.000000, bitrate: 391 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 14.067000
+      Metadata:
+        title           : CareFolio / SehatRelay
+    Chapter #0:1: start 14.067000, end 24.733000
+      Metadata:
+        title           : The wider application
+    Chapter #0:2: start 24.733000, end 35.633000
+      Metadata:
+        title           : 1 / Capture the visit story
+    Chapter #0:3: start 35.633000, end 47.699000
+      Metadata:
+        title           : Voice input / Review before insertion
+    Chapter #0:4: start 47.699000, end 57.966000
+      Metadata:
+        title           : 2 / Open the ASHA visit workspace
+    Chapter #0:5: start 57.966000, end 68.033000
+      Metadata:
+        title           : Voice option / Installed Wispr Flow
+    Chapter #0:6: start 68.033000, end 79.433000
+      Metadata:
+        title           : 3 / Generate and inspect the sample note
+    Chapter #0:7: start 79.433000, end 92.433000
+      Metadata:
+        title           : 4 / Review every field
+    Chapter #0:8: start 92.433000, end 101.166000
+      Metadata:
+        title           : 5 / Save a draft
+    Chapter #0:9: start 101.166000, end 110.133000
+      Metadata:
+        title           : 6 / Confirm the referral
+    Chapter #0:10: start 110.133000, end 117.633000
+      Metadata:
+        title           : Referral submitted
+    Chapter #0:11: start 117.633000, end 125.966000
+      Metadata:
+        title           : 7 / Open the clinician inbox
+    Chapter #0:12: start 125.966000, end 134.433000
+      Metadata:
+        title           : Clinician / Read source and note
+    Chapter #0:13: start 134.433000, end 144.899000
+      Metadata:
+        title           : 8 / Acknowledge receipt
+    Chapter #0:14: start 144.899000, end 153.399000
+      Metadata:
+        title           : Follow-up and closure
+    Chapter #0:15: start 153.399000, end 165.999000
+      Metadata:
+        title           : Voice / Review / Relay
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 270 kb/s, 30 fps, 30 tbr, 15360 tbn, start 0.021029 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 111 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+  Stream #0:2[0x3](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to 'D:\Scaler Hackathon\SehatRelay\output\video\SehatRelay_Evaluator_Demo_Under_3_Minutes.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : SehatRelay - Evaluator Demo Under Three Minutes
+    artist          : CareFolio / SehatRelay
+    comment         : Edited synthetic-data demonstration. English voiceover uses Microsoft Zira. Voice input controls are shown without a live microphone test. Tara uses predefined sample fields.
+    encoder         : Lavf62.12.101
+  Chapters:
+    Chapter #0:0: start 0.000000, end 14.067000
+      Metadata:
+        title           : CareFolio / SehatRelay
+    Chapter #0:1: start 14.067000, end 24.733000
+      Metadata:
+        title           : The wider application
+    Chapter #0:2: start 24.733000, end 35.633000
+      Metadata:
+        title           : 1 / Capture the visit story
+    Chapter #0:3: start 35.633000, end 47.699000
+      Metadata:
+        title           : Voice input / Review before insertion
+    Chapter #0:4: start 47.699000, end 57.966000
+      Metadata:
+        title           : 2 / Open the ASHA visit workspace
+    Chapter #0:5: start 57.966000, end 68.033000
+      Metadata:
+        title           : Voice option / Installed Wispr Flow
+    Chapter #0:6: start 68.033000, end 79.433000
+      Metadata:
+        title           : 3 / Generate and inspect the sample note
+    Chapter #0:7: start 79.433000, end 92.433000
+      Metadata:
+        title           : 4 / Review every field
+    Chapter #0:8: start 92.433000, end 101.166000
+      Metadata:
+        title           : 5 / Save a draft
+    Chapter #0:9: start 101.166000, end 110.133000
+      Metadata:
+        title           : 6 / Confirm the referral
+    Chapter #0:10: start 110.133000, end 117.633000
+      Metadata:
+        title           : Referral submitted
+    Chapter #0:11: start 117.633000, end 125.966000
+      Metadata:
+        title           : 7 / Open the clinician inbox
+    Chapter #0:12: start 125.966000, end 134.433000
+      Metadata:
+        title           : Clinician / Read source and note
+    Chapter #0:13: start 134.433000, end 144.899000
+      Metadata:
+        title           : 8 / Acknowledge receipt
+    Chapter #0:14: start 144.899000, end 153.399000
+      Metadata:
+        title           : Follow-up and closure
+    Chapter #0:15: start 153.399000, end 165.999000
+      Metadata:
+        title           : Voice / Review / Relay
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 270 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 192 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.101 aac
+      handler_name    : SoundHandler
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 680960, current: 680320; changing to 680961. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 1715553, current: 1715489; changing to 1715554. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 2295073, current: 2294689; changing to 2295074. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 2788257, current: 2787489; changing to 2788258. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 3270817, current: 3270689; changing to 3270818. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 3816481, current: 3815841; changing to 3816482. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 4439457, current: 4438817; changing to 4439458. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 4859681, current: 4859041; changing to 4859682. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 5290145, current: 5289441; changing to 5290146. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 5648865, current: 5648417; changing to 5648866. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 6049825, current: 6049441; changing to 6049826. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 6456993, current: 6456865; changing to 6456994. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 6959649, current: 6959265; changing to 6959650. This may result in incorrect timestamps in the output file.
+[aac @ 000001a862f70300] Queue input is backward in time
+[aost#0:1/aac @ 000001a862f700c0] Non-monotonic DTS; previous: 7366817, current: 7366241; changing to 7366818. This may result in incorrect timestamps in the output file.
+[Parsed_loudnorm_0 @ 000001a860bb7700] 
+Input Integrated:    -20.3 LUFS
+Input True Peak:      -2.8 dBTP
+Input LRA:             2.3 LU
+Input Threshold:     -30.7 LUFS
+
+Output Integrated:   -16.1 LUFS
+Output True Peak:     -1.5 dBTP
+Output LRA:            2.4 LU
+Output Threshold:    -26.4 LUFS
+
+Normalization Type:   Dynamic
+Target Offset:        +0.1 LU
+[mp4 @ 000001a860bfebc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001a860b34900] video:5482KiB audio:2377KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 2.325757%
+frame= 4980 fps=762 q=-1.0 Lsize=    8042KiB time=00:02:45.95 bitrate= 397.0kbits/s speed=25.4x elapsed=0:00:06.53    
+[aac @ 000001a862f70300] Qavg: 64614.281
