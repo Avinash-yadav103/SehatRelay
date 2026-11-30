@@ -1,0 +1,559 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'D:\Scaler Hackathon\SehatRelay\tmp\demo-merged\combined-before-audio.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : CareFolio and SehatRelay - Complete Guided Demo
+    artist          : CareFolio / SehatRelay
+    encoder         : Lavf62.12.101
+    comment         : Overview followed by the detailed application tour. English narration uses Microsoft Zira. Synthetic and built-in sample data. Screen states are sometimes held for explanation.
+  Duration: 00:13:47.15, start: 0.000000, bitrate: 323 kb/s
+  Chapters:
+    Chapter #0:0: start 0.000000, end 12.800000
+      Metadata:
+        title           : Overview: CareFolio / SehatRelay
+    Chapter #0:1: start 12.800000, end 22.933000
+      Metadata:
+        title           : Overview: One application / Four role workspaces
+    Chapter #0:2: start 22.933000, end 29.533000
+      Metadata:
+        title           : Overview: Built-in demo login / Patient
+    Chapter #0:3: start 29.533000, end 40.700000
+      Metadata:
+        title           : Overview: Patient / Medical records
+    Chapter #0:4: start 40.700000, end 50.900000
+      Metadata:
+        title           : Overview: Doctor / Patient and scheduling overview
+    Chapter #0:5: start 50.900000, end 60.633000
+      Metadata:
+        title           : Overview: SehatRelay / Capture the original story
+    Chapter #0:6: start 60.633000, end 73.033000
+      Metadata:
+        title           : Overview: Voice entry / Review before insertion
+    Chapter #0:7: start 73.033000, end 84.733000
+      Metadata:
+        title           : Overview: SehatRelay / Document a visit
+    Chapter #0:8: start 84.733000, end 95.766000
+      Metadata:
+        title           : Overview: SunoSure / Inspect source and missing details
+    Chapter #0:9: start 95.766000, end 116.233000
+      Metadata:
+        title           : Overview: SunoSure / Verify all 12 fields
+    Chapter #0:10: start 116.233000, end 126.333000
+      Metadata:
+        title           : Overview: Referral / Explicit submission review
+    Chapter #0:11: start 126.333000, end 143.733000
+      Metadata:
+        title           : Overview: Referral / Submitted and locked for review
+    Chapter #0:12: start 143.733000, end 151.933000
+      Metadata:
+        title           : Overview: Clinician / Open the submitted referral
+    Chapter #0:13: start 151.933000, end 161.166000
+      Metadata:
+        title           : Overview: Clinician / Acknowledgement recorded
+    Chapter #0:14: start 161.166000, end 169.500000
+      Metadata:
+        title           : Full walkthrough / Account setup and patient tools
+    Chapter #0:15: start 169.500000, end 181.166000
+      Metadata:
+        title           : Account setup / Registration
+    Chapter #0:16: start 181.166000, end 192.833000
+      Metadata:
+        title           : Account setup / Medical information
+    Chapter #0:17: start 192.833000, end 208.533000
+      Metadata:
+        title           : Built-in demo login / Patient
+    Chapter #0:18: start 208.533000, end 218.900000
+      Metadata:
+        title           : Patient / Overview
+    Chapter #0:19: start 218.900000, end 232.666000
+      Metadata:
+        title           : Patient / Medical records
+    Chapter #0:20: start 232.666000, end 242.966000
+      Metadata:
+        title           : Patient / Access control
+    Chapter #0:21: start 242.966000, end 252.700000
+      Metadata:
+        title           : Patient / Appointments
+    Chapter #0:22: start 252.700000, end 263.000000
+      Metadata:
+        title           : Patient / Appointment booking
+    Chapter #0:23: start 263.000000, end 272.800000
+      Metadata:
+        title           : Patient / Health tracking
+    Chapter #0:24: start 272.800000, end 282.700000
+      Metadata:
+        title           : Patient / Vaccinations
+    Chapter #0:25: start 282.700000, end 293.933000
+      Metadata:
+        title           : Patient / Access logs
+    Chapter #0:26: start 293.933000, end 305.033000
+      Metadata:
+        title           : Patient / Profile
+    Chapter #0:27: start 305.033000, end 311.700000
+      Metadata:
+        title           : Next / The doctor workspace
+    Chapter #0:28: start 311.700000, end 323.066000
+      Metadata:
+        title           : Doctor / Patient and scheduling overview
+    Chapter #0:29: start 323.066000, end 333.300000
+      Metadata:
+        title           : Doctor / Records
+    Chapter #0:30: start 333.300000, end 343.366000
+      Metadata:
+        title           : Doctor / Medical records workspace
+    Chapter #0:31: start 343.366000, end 352.600000
+      Metadata:
+        title           : Doctor / Patients
+    Chapter #0:32: start 352.600000, end 363.000000
+      Metadata:
+        title           : Doctor / Appointments
+    Chapter #0:33: start 363.000000, end 373.400000
+      Metadata:
+        title           : Doctor / Profile
+    Chapter #0:34: start 373.400000, end 381.266000
+      Metadata:
+        title           : Next / Research tools
+    Chapter #0:35: start 381.266000, end 392.133000
+      Metadata:
+        title           : Student / Research overview
+    Chapter #0:36: start 392.133000, end 403.266000
+      Metadata:
+        title           : Student / Datasets
+    Chapter #0:37: start 403.266000, end 413.500000
+      Metadata:
+        title           : Student / Projects
+    Chapter #0:38: start 413.500000, end 424.700000
+      Metadata:
+        title           : Student / Analytics
+    Chapter #0:39: start 424.700000, end 434.833000
+      Metadata:
+        title           : Student / Profile and settings
+    Chapter #0:40: start 434.833000, end 444.366000
+      Metadata:
+        title           : Student / Settings
+    Chapter #0:41: start 444.366000, end 452.566000
+      Metadata:
+        title           : Next / Administration and reporting
+    Chapter #0:42: start 452.566000, end 462.966000
+      Metadata:
+        title           : Government / Administration overview
+    Chapter #0:43: start 462.966000, end 472.033000
+      Metadata:
+        title           : Government / Hospitals
+    Chapter #0:44: start 472.033000, end 482.633000
+      Metadata:
+        title           : Government / Registrations
+    Chapter #0:45: start 482.633000, end 493.166000
+      Metadata:
+        title           : Government / Demographics
+    Chapter #0:46: start 493.166000, end 502.633000
+      Metadata:
+        title           : Government / Analytics
+    Chapter #0:47: start 502.633000, end 513.133000
+      Metadata:
+        title           : Government / Profile
+    Chapter #0:48: start 513.133000, end 522.966000
+      Metadata:
+        title           : Next / A complete synthetic referral
+    Chapter #0:49: start 522.966000, end 539.633000
+      Metadata:
+        title           : SehatRelay / Capture the original story
+    Chapter #0:50: start 539.633000, end 559.333000
+      Metadata:
+        title           : Voice entry / Review before insertion
+    Chapter #0:51: start 559.333000, end 581.833000
+      Metadata:
+        title           : SehatRelay / Document a visit
+    Chapter #0:52: start 581.833000, end 600.566000
+      Metadata:
+        title           : Text entry / Installed Wispr Flow
+    Chapter #0:53: start 600.566000, end 621.566000
+      Metadata:
+        title           : SunoSure / Inspect source and missing details
+    Chapter #0:54: start 621.566000, end 642.033000
+      Metadata:
+        title           : SunoSure / Verify all 12 fields
+    Chapter #0:55: start 642.033000, end 661.566000
+      Metadata:
+        title           : Referral / Save a server draft
+    Chapter #0:56: start 661.566000, end 678.266000
+      Metadata:
+        title           : Referral / Explicit submission review
+    Chapter #0:57: start 678.266000, end 695.666000
+      Metadata:
+        title           : Referral / Submitted and locked for review
+    Chapter #0:58: start 695.666000, end 703.899000
+      Metadata:
+        title           : Next / Clinician review and acknowledgement
+    Chapter #0:59: start 703.899000, end 719.299000
+      Metadata:
+        title           : Clinician / Open the submitted referral
+    Chapter #0:60: start 719.299000, end 737.666000
+      Metadata:
+        title           : Clinician / Read the original source
+    Chapter #0:61: start 737.666000, end 756.199000
+      Metadata:
+        title           : Clinician / Acknowledgement recorded
+    Chapter #0:62: start 756.199000, end 770.866000
+      Metadata:
+        title           : Clinician / Follow-up status
+    Chapter #0:63: start 770.866000, end 788.333000
+      Metadata:
+        title           : Referral / Completed timeline
+    Chapter #0:64: start 788.333000, end 808.333000
+      Metadata:
+        title           : ASHA / Confirm the saved outcome
+    Chapter #0:65: start 808.333000, end 827.133000
+      Metadata:
+        title           : CareFolio / Voice, review, relay
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 199 kb/s, 30 fps, 30 tbr, 15360 tbn, start 0.021029 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 114 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+  Stream #0:2[0x3](eng): Data: bin_data (text / 0x74786574), 0 kb/s
+    Metadata:
+      handler_name    : SubtitleHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #0:1 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+Output #0, mp4, to 'D:\Scaler Hackathon\SehatRelay\output\video\CareFolio_Complete_Guided_Demo.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : CareFolio and SehatRelay - Complete Guided Demo
+    artist          : CareFolio / SehatRelay
+    comment         : Overview followed by the detailed application tour. English narration uses Microsoft Zira. Synthetic and built-in sample data. Screen states are sometimes held for explanation.
+    encoder         : Lavf62.12.101
+  Chapters:
+    Chapter #0:0: start 0.000000, end 12.800000
+      Metadata:
+        title           : Overview: CareFolio / SehatRelay
+    Chapter #0:1: start 12.800000, end 22.933000
+      Metadata:
+        title           : Overview: One application / Four role workspaces
+    Chapter #0:2: start 22.933000, end 29.533000
+      Metadata:
+        title           : Overview: Built-in demo login / Patient
+    Chapter #0:3: start 29.533000, end 40.700000
+      Metadata:
+        title           : Overview: Patient / Medical records
+    Chapter #0:4: start 40.700000, end 50.900000
+      Metadata:
+        title           : Overview: Doctor / Patient and scheduling overview
+    Chapter #0:5: start 50.900000, end 60.633000
+      Metadata:
+        title           : Overview: SehatRelay / Capture the original story
+    Chapter #0:6: start 60.633000, end 73.033000
+      Metadata:
+        title           : Overview: Voice entry / Review before insertion
+    Chapter #0:7: start 73.033000, end 84.733000
+      Metadata:
+        title           : Overview: SehatRelay / Document a visit
+    Chapter #0:8: start 84.733000, end 95.766000
+      Metadata:
+        title           : Overview: SunoSure / Inspect source and missing details
+    Chapter #0:9: start 95.766000, end 116.233000
+      Metadata:
+        title           : Overview: SunoSure / Verify all 12 fields
+    Chapter #0:10: start 116.233000, end 126.333000
+      Metadata:
+        title           : Overview: Referral / Explicit submission review
+    Chapter #0:11: start 126.333000, end 143.733000
+      Metadata:
+        title           : Overview: Referral / Submitted and locked for review
+    Chapter #0:12: start 143.733000, end 151.933000
+      Metadata:
+        title           : Overview: Clinician / Open the submitted referral
+    Chapter #0:13: start 151.933000, end 161.166000
+      Metadata:
+        title           : Overview: Clinician / Acknowledgement recorded
+    Chapter #0:14: start 161.166000, end 169.500000
+      Metadata:
+        title           : Full walkthrough / Account setup and patient tools
+    Chapter #0:15: start 169.500000, end 181.166000
+      Metadata:
+        title           : Account setup / Registration
+    Chapter #0:16: start 181.166000, end 192.833000
+      Metadata:
+        title           : Account setup / Medical information
+    Chapter #0:17: start 192.833000, end 208.533000
+      Metadata:
+        title           : Built-in demo login / Patient
+    Chapter #0:18: start 208.533000, end 218.900000
+      Metadata:
+        title           : Patient / Overview
+    Chapter #0:19: start 218.900000, end 232.666000
+      Metadata:
+        title           : Patient / Medical records
+    Chapter #0:20: start 232.666000, end 242.966000
+      Metadata:
+        title           : Patient / Access control
+    Chapter #0:21: start 242.966000, end 252.700000
+      Metadata:
+        title           : Patient / Appointments
+    Chapter #0:22: start 252.700000, end 263.000000
+      Metadata:
+        title           : Patient / Appointment booking
+    Chapter #0:23: start 263.000000, end 272.800000
+      Metadata:
+        title           : Patient / Health tracking
+    Chapter #0:24: start 272.800000, end 282.700000
+      Metadata:
+        title           : Patient / Vaccinations
+    Chapter #0:25: start 282.700000, end 293.933000
+      Metadata:
+        title           : Patient / Access logs
+    Chapter #0:26: start 293.933000, end 305.033000
+      Metadata:
+        title           : Patient / Profile
+    Chapter #0:27: start 305.033000, end 311.700000
+      Metadata:
+        title           : Next / The doctor workspace
+    Chapter #0:28: start 311.700000, end 323.066000
+      Metadata:
+        title           : Doctor / Patient and scheduling overview
+    Chapter #0:29: start 323.066000, end 333.300000
+      Metadata:
+        title           : Doctor / Records
+    Chapter #0:30: start 333.300000, end 343.366000
+      Metadata:
+        title           : Doctor / Medical records workspace
+    Chapter #0:31: start 343.366000, end 352.600000
+      Metadata:
+        title           : Doctor / Patients
+    Chapter #0:32: start 352.600000, end 363.000000
+      Metadata:
+        title           : Doctor / Appointments
+    Chapter #0:33: start 363.000000, end 373.400000
+      Metadata:
+        title           : Doctor / Profile
+    Chapter #0:34: start 373.400000, end 381.266000
+      Metadata:
+        title           : Next / Research tools
+    Chapter #0:35: start 381.266000, end 392.133000
+      Metadata:
+        title           : Student / Research overview
+    Chapter #0:36: start 392.133000, end 403.266000
+      Metadata:
+        title           : Student / Datasets
+    Chapter #0:37: start 403.266000, end 413.500000
+      Metadata:
+        title           : Student / Projects
+    Chapter #0:38: start 413.500000, end 424.700000
+      Metadata:
+        title           : Student / Analytics
+    Chapter #0:39: start 424.700000, end 434.833000
+      Metadata:
+        title           : Student / Profile and settings
+    Chapter #0:40: start 434.833000, end 444.366000
+      Metadata:
+        title           : Student / Settings
+    Chapter #0:41: start 444.366000, end 452.566000
+      Metadata:
+        title           : Next / Administration and reporting
+    Chapter #0:42: start 452.566000, end 462.966000
+      Metadata:
+        title           : Government / Administration overview
+    Chapter #0:43: start 462.966000, end 472.033000
+      Metadata:
+        title           : Government / Hospitals
+    Chapter #0:44: start 472.033000, end 482.633000
+      Metadata:
+        title           : Government / Registrations
+    Chapter #0:45: start 482.633000, end 493.166000
+      Metadata:
+        title           : Government / Demographics
+    Chapter #0:46: start 493.166000, end 502.633000
+      Metadata:
+        title           : Government / Analytics
+    Chapter #0:47: start 502.633000, end 513.133000
+      Metadata:
+        title           : Government / Profile
+    Chapter #0:48: start 513.133000, end 522.966000
+      Metadata:
+        title           : Next / A complete synthetic referral
+    Chapter #0:49: start 522.966000, end 539.633000
+      Metadata:
+        title           : SehatRelay / Capture the original story
+    Chapter #0:50: start 539.633000, end 559.333000
+      Metadata:
+        title           : Voice entry / Review before insertion
+    Chapter #0:51: start 559.333000, end 581.833000
+      Metadata:
+        title           : SehatRelay / Document a visit
+    Chapter #0:52: start 581.833000, end 600.566000
+      Metadata:
+        title           : Text entry / Installed Wispr Flow
+    Chapter #0:53: start 600.566000, end 621.566000
+      Metadata:
+        title           : SunoSure / Inspect source and missing details
+    Chapter #0:54: start 621.566000, end 642.033000
+      Metadata:
+        title           : SunoSure / Verify all 12 fields
+    Chapter #0:55: start 642.033000, end 661.566000
+      Metadata:
+        title           : Referral / Save a server draft
+    Chapter #0:56: start 661.566000, end 678.266000
+      Metadata:
+        title           : Referral / Explicit submission review
+    Chapter #0:57: start 678.266000, end 695.666000
+      Metadata:
+        title           : Referral / Submitted and locked for review
+    Chapter #0:58: start 695.666000, end 703.899000
+      Metadata:
+        title           : Next / Clinician review and acknowledgement
+    Chapter #0:59: start 703.899000, end 719.299000
+      Metadata:
+        title           : Clinician / Open the submitted referral
+    Chapter #0:60: start 719.299000, end 737.666000
+      Metadata:
+        title           : Clinician / Read the original source
+    Chapter #0:61: start 737.666000, end 756.199000
+      Metadata:
+        title           : Clinician / Acknowledgement recorded
+    Chapter #0:62: start 756.199000, end 770.866000
+      Metadata:
+        title           : Clinician / Follow-up status
+    Chapter #0:63: start 770.866000, end 788.333000
+      Metadata:
+        title           : Referral / Completed timeline
+    Chapter #0:64: start 788.333000, end 808.333000
+      Metadata:
+        title           : ASHA / Confirm the saved outcome
+    Chapter #0:65: start 808.333000, end 827.133000
+      Metadata:
+        title           : CareFolio / Voice, review, relay
+  Stream #0:0(und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 199 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc62.28.101 libx264
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, mono, fltp, 192 kb/s (default)
+    Metadata:
+      encoder         : Lavc62.28.101 aac
+      handler_name    : SoundHandler
+[aac @ 000001d2157c5980] Queue input is backward in time
+    Last message repeated 1 times
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 1102848, current: 1102832; changing to 1102849. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 1423344, current: 1422704; changing to 1423345. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 1959280, current: 1958704; changing to 1959281. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 2447152, current: 2446256; changing to 2447153. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 2915248, current: 2914480; changing to 2915249. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 3508400, current: 3507632; changing to 3508401. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 4599664, current: 4598832; changing to 4599665. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 5581872, current: 5581232; changing to 5581873. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 6903664, current: 6903280; changing to 6903665. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 7295472, current: 7294832; changing to 7295473. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 7740272, current: 7740080; changing to 7740273. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 8698160, current: 8698032; changing to 8698161. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 9258160, current: 9258032; changing to 9258161. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 10509296, current: 10509232; changing to 10509297. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 11667696, current: 11667504; changing to 11667697. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 12132400, current: 12131632; changing to 12132401. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 12629296, current: 12629104; changing to 12629297. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 13098096, current: 13097456; changing to 13098097. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 13572592, current: 13571632; changing to 13572593. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 14112304, current: 14111856; changing to 14112305. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 14644336, current: 14643632; changing to 14644337. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 14964144, current: 14963632; changing to 14964145. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 15509424, current: 15509232; changing to 15509425. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 16002800, current: 16002480; changing to 16002801. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 16485808, current: 16485680; changing to 16485809. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 16926000, current: 16925808; changing to 16926001. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 17429616, current: 17429104; changing to 17429617. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 17926768, current: 17926256; changing to 17926769. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 18304112, current: 18303856; changing to 18304113. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 18826096, current: 18825456; changing to 18826097. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 19851376, current: 19851056; changing to 19851377. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+    Last message repeated 2 times
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 21727920, current: 21727280; changing to 21727921. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 22225968, current: 22225456; changing to 22225969. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+    Last message repeated 1 times
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 23168560, current: 23168432; changing to 23168561. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 23676336, current: 23676065; changing to 23676337. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 24130721, current: 24130465; changing to 24130722. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 24633249, current: 24632417; changing to 24633250. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 25106529, current: 25106465; changing to 25106530. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 25907233, current: 25906465; changing to 25907234. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 26851617, current: 26851041; changing to 26851618. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 28831137, current: 28830241; changing to 28831138. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 31758625, current: 31758241; changing to 31758626. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 32557985, current: 32557793; changing to 32557986. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 33397473, current: 33397089; changing to 33397474. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 33789281, current: 33789217; changing to 33789282. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 35410081, current: 35410017; changing to 35410082. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 36300897, current: 36300641; changing to 36300898. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 37005153, current: 37004641; changing to 37005154. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 37844321, current: 37844065; changing to 37844322. This may result in incorrect timestamps in the output file.
+[aac @ 000001d2157c5980] Queue input is backward in time
+[aost#0:1/aac @ 000001d2157c5700] Non-monotonic DTS; previous: 38802529, current: 38802017; changing to 38802530. This may result in incorrect timestamps in the output file.
+[Parsed_loudnorm_0 @ 000001d21360a400] 
+Input Integrated:    -20.3 LUFS
+Input True Peak:      -2.2 dBTP
+Input LRA:             2.5 LU
+Input Threshold:     -30.7 LUFS
+
+Output Integrated:   -16.1 LUFS
+Output True Peak:     -1.5 dBTP
+Output LRA:            2.7 LU
+Output Threshold:    -26.4 LUFS
+
+Normalization Type:   Dynamic
+Target Offset:        +0.1 LU
+[mp4 @ 000001d215b2ebc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001d213563e40] video:20187KiB audio:12199KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 2.781554%
+frame=24814 fps=1147 q=-1.0 Lsize=   33287KiB time=00:13:47.08 bitrate= 329.7kbits/s speed=38.2x elapsed=0:00:21.63    
+[aac @ 000001d2157c5980] Qavg: 64613.473

@@ -1,0 +1,66 @@
+00:00 Overview: CareFolio / SehatRelay
+00:12 Overview: One application / Four role workspaces
+00:22 Overview: Built-in demo login / Patient
+00:29 Overview: Patient / Medical records
+00:40 Overview: Doctor / Patient and scheduling overview
+00:50 Overview: SehatRelay / Capture the original story
+01:00 Overview: Voice entry / Review before insertion
+01:13 Overview: SehatRelay / Document a visit
+01:24 Overview: SunoSure / Inspect source and missing details
+01:35 Overview: SunoSure / Verify all 12 fields
+01:56 Overview: Referral / Explicit submission review
+02:06 Overview: Referral / Submitted and locked for review
+02:23 Overview: Clinician / Open the submitted referral
+02:31 Overview: Clinician / Acknowledgement recorded
+02:41 Full walkthrough / Account setup and patient tools
+02:49 Account setup / Registration
+03:01 Account setup / Medical information
+03:12 Built-in demo login / Patient
+03:28 Patient / Overview
+03:38 Patient / Medical records
+03:52 Patient / Access control
+04:02 Patient / Appointments
+04:12 Patient / Appointment booking
+04:22 Patient / Health tracking
+04:32 Patient / Vaccinations
+04:42 Patient / Access logs
+04:53 Patient / Profile
+05:05 Next / The doctor workspace
+05:11 Doctor / Patient and scheduling overview
+05:23 Doctor / Records
+05:33 Doctor / Medical records workspace
+05:43 Doctor / Patients
+05:52 Doctor / Appointments
+06:02 Doctor / Profile
+06:13 Next / Research tools
+06:21 Student / Research overview
+06:32 Student / Datasets
+06:43 Student / Projects
+06:53 Student / Analytics
+07:04 Student / Profile and settings
+07:14 Student / Settings
+07:24 Next / Administration and reporting
+07:32 Government / Administration overview
+07:42 Government / Hospitals
+07:52 Government / Registrations
+08:02 Government / Demographics
+08:13 Government / Analytics
+08:22 Government / Profile
+08:33 Next / A complete synthetic referral
+08:42 SehatRelay / Capture the original story
+08:59 Voice entry / Review before insertion
+09:19 SehatRelay / Document a visit
+09:41 Text entry / Installed Wispr Flow
+10:00 SunoSure / Inspect source and missing details
+10:21 SunoSure / Verify all 12 fields
+10:42 Referral / Save a server draft
+11:01 Referral / Explicit submission review
+11:18 Referral / Submitted and locked for review
+11:35 Next / Clinician review and acknowledgement
+11:43 Clinician / Open the submitted referral
+11:59 Clinician / Read the original source
+12:17 Clinician / Acknowledgement recorded
+12:36 Clinician / Follow-up status
+12:50 Referral / Completed timeline
+13:08 ASHA / Confirm the saved outcome
+13:28 CareFolio / Voice, review, relay

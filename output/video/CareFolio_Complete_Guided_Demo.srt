@@ -1,0 +1,776 @@
+1
+00:00:00,070 --> 00:00:03,332
+CareFolio brings patient workspaces and SehatRelay referrals together.
+
+2
+00:00:03,332 --> 00:00:05,370
+This is a synthetic-data prototype.
+
+3
+00:00:05,370 --> 00:00:12,302
+We will tour the application, then complete a reviewed handoff from a community worker to a
+clinician.
+
+4
+00:00:12,870 --> 00:00:17,226
+The broader application includes patient, doctor, student and government workspaces.
+
+5
+00:00:17,226 --> 00:00:22,452
+Their existing sample screens sit alongside the new visit and referral experience.
+
+6
+00:00:23,003 --> 00:00:26,901
+The built-in demo login opens role workspaces without a real identity.
+
+7
+00:00:26,901 --> 00:00:29,027
+We start with the patient view.
+
+8
+00:00:29,603 --> 00:00:33,675
+Patients can browse sample medical records, appointments and access controls.
+
+9
+00:00:33,675 --> 00:00:40,190
+These legacy screens are UI examples; their external backend services are not provisioned for
+this demo.
+
+10
+00:00:40,770 --> 00:00:44,378
+The doctor dashboard provides sample patient and scheduling views.
+
+11
+00:00:44,378 --> 00:00:50,392
+Student and government roles add research and reporting screens, with their sample status kept
+explicit.
+
+12
+00:00:50,970 --> 00:00:53,685
+A visit starts with the worker's own words.
+
+13
+00:00:53,685 --> 00:00:56,739
+Load the fictional Tara example or type a narrative.
+
+14
+00:00:56,739 --> 00:01:00,132
+The original text stays editable and travels with the referral.
+
+15
+00:01:00,703 --> 00:01:03,769
+The browser microphone has a transcript-review step.
+
+16
+00:01:03,769 --> 00:01:07,274
+Installed Wispr Flow is a separate text-entry option.
+
+17
+00:01:07,274 --> 00:01:12,530
+This recording shows the controls; actual speech and language quality remain untested.
+
+18
+00:01:13,103 --> 00:01:15,889
+The ASHA demo role prepares the visit.
+
+19
+00:01:15,889 --> 00:01:20,266
+No AI key is configured, so Tara uses predefined sample fields.
+
+20
+00:01:20,266 --> 00:01:24,246
+Other narratives require manual entry or a configured AI provider.
+
+21
+00:01:24,803 --> 00:01:27,617
+SunoSure places the source beside the note.
+
+22
+00:01:27,617 --> 00:01:30,833
+Tara's symptom duration is missing and stays unknown.
+
+23
+00:01:30,833 --> 00:01:35,256
+Every field needs human review, including details that were not provided.
+
+24
+00:01:35,836 --> 00:01:41,097
+We enter Demo PHC as the fictional receiving facility, then check all twelve fields.
+
+25
+00:01:41,097 --> 00:01:44,855
+Empty fields stay unknown and are explicitly reviewed that way.
+
+26
+00:01:44,855 --> 00:01:49,364
+This also illustrates the distinction between source-linked details and manually entered
+information.
+
+27
+00:01:49,364 --> 00:01:55,752
+Changing a field clears its verification, and changing the narrative requires the details to
+be checked again.
+
+28
+00:01:56,303 --> 00:02:02,311
+After reviewing all twelve fields and entering Demo PHC, the worker saves the draft and
+confirms submission.
+
+29
+00:02:02,311 --> 00:02:05,845
+This is a real synthetic record saved through the application.
+
+30
+00:02:06,403 --> 00:02:09,984
+Confirm submission saves the referral and locks further worker edits.
+
+31
+00:02:09,984 --> 00:02:15,714
+The application shows that it was sent for clinician review, and the timeline records the
+transition.
+
+32
+00:02:15,714 --> 00:02:18,937
+The next step is acknowledgement by the receiving clinician.
+
+33
+00:02:18,937 --> 00:02:23,234
+We can open the clinician inbox using the app's explicit demo-role action.
+
+34
+00:02:23,803 --> 00:02:28,007
+The clinician opens the same submitted referral and reviews its source.
+
+35
+00:02:28,007 --> 00:02:31,446
+Demo role switching is separate from production staff authentication.
+
+36
+00:02:32,003 --> 00:02:35,545
+The clinician adds a review note and acknowledges receipt.
+
+37
+00:02:35,545 --> 00:02:40,661
+The timeline records the actor and timestamp, completing the handoff with visible
+confirmation.
+
+38
+00:02:41,236 --> 00:02:43,001
+That was the quick overview.
+
+39
+00:02:43,001 --> 00:02:48,999
+Let's now go through the application screen by screen, starting with account setup and the
+patient workspace.
+
+40
+00:02:49,570 --> 00:02:52,804
+Registration provides patient and student entry points.
+
+41
+00:02:52,804 --> 00:02:56,037
+The form includes identity and account fields.
+
+42
+00:02:56,037 --> 00:03:00,657
+We inspect the available interface without submitting an identity-verification request.
+
+43
+00:03:01,236 --> 00:03:06,325
+Medical Information collects allergies, medications, existing conditions and an emergency
+contact.
+
+44
+00:03:06,325 --> 00:03:12,338
+Its repeated sections let users organize these details before continuing with account setup.
+
+45
+00:03:12,903 --> 00:03:18,068
+On the sign-in page, select a role and use Skip Verification and Login Directly.
+
+46
+00:03:18,068 --> 00:03:20,651
+This is the application's existing demo path.
+
+47
+00:03:20,651 --> 00:03:25,816
+It opens a fictional user workspace without presenting the sign-in as real identity
+verification.
+
+48
+00:03:25,816 --> 00:03:28,029
+We start with the patient role.
+
+49
+00:03:28,603 --> 00:03:32,681
+The patient overview combines profile completion, access requests and appointments.
+
+50
+00:03:32,681 --> 00:03:38,390
+The missing-profile message reflects a legacy backend that is not running for this recording.
+
+51
+00:03:38,970 --> 00:03:43,652
+Medical Records displays built-in examples with dates, clinicians and supporting information.
+
+52
+00:03:43,652 --> 00:03:47,484
+Each entry has viewing, sharing, download and editing controls.
+
+53
+00:03:47,484 --> 00:03:52,167
+The upload control provides an entry point for adding a record.
+
+54
+00:03:52,736 --> 00:03:56,448
+Access Control shows active record permissions and requests.
+
+55
+00:03:56,448 --> 00:03:59,231
+Its grant-access control is visible here.
+
+56
+00:03:59,231 --> 00:04:02,479
+We leave permissions unchanged during the demonstration.
+
+57
+00:04:03,036 --> 00:04:07,822
+Appointments displays upcoming and past example visits, with consultation details and actions.
+
+58
+00:04:07,822 --> 00:04:12,209
+The booking control opens the next part of the patient journey.
+
+59
+00:04:12,770 --> 00:04:17,233
+The appointment-booking page lays out hospital, doctor, date and confirmation stages.
+
+60
+00:04:17,233 --> 00:04:22,508
+We inspect the first stage and its hospital choices, without creating a booking.
+
+61
+00:04:23,070 --> 00:04:26,431
+Health Tracking separates medication reminders from health tracking.
+
+62
+00:04:26,431 --> 00:04:32,312
+The medication view is currently empty, with an add-medication control ready for user input.
+
+63
+00:04:32,870 --> 00:04:38,379
+Vaccinations presents example records with status labels, dates and download or share
+controls.
+
+64
+00:04:38,379 --> 00:04:42,192
+Search and category filtering help narrow the displayed list.
+
+65
+00:04:42,770 --> 00:04:46,188
+The access-logs screen presents a blockchain transaction-log interface.
+
+66
+00:04:46,188 --> 00:04:48,752
+Its current list has no transactions.
+
+67
+00:04:48,752 --> 00:04:53,452
+We show that empty state without claiming a live blockchain connection.
+
+68
+00:04:54,003 --> 00:04:58,122
+The patient profile includes personal, medical and emergency-contact tabs.
+
+69
+00:04:58,122 --> 00:05:01,784
+A profile summary sits beside the editable form.
+
+70
+00:05:01,784 --> 00:05:04,531
+We leave these account fields unchanged.
+
+71
+00:05:05,103 --> 00:05:11,216
+Next, we'll switch to the doctor demo role and look at the patient list, medical records and
+appointment schedule.
+
+72
+00:05:11,770 --> 00:05:15,653
+The Doctor demo role opens patient and appointment views.
+
+73
+00:05:15,653 --> 00:05:22,557
+The dashboard combines sample caseload entries, appointment counts and access requests, with
+search and scheduling controls.
+
+74
+00:05:23,136 --> 00:05:29,438
+The records route provides a filterable table with record names, clinicians, categories and
+status labels.
+
+75
+00:05:29,438 --> 00:05:32,799
+This view makes the existing record-browsing interface visible.
+
+76
+00:05:33,370 --> 00:05:38,735
+The dedicated medical-records route places that browsing interface inside the doctor workspace
+navigation.
+
+77
+00:05:38,735 --> 00:05:42,862
+Filters and a new-record control sit alongside the example table.
+
+78
+00:05:43,436 --> 00:05:48,555
+My Patients presents the sample caseload with age, condition, status and visit details.
+
+79
+00:05:48,555 --> 00:05:52,099
+Search and patient actions are available beside the list.
+
+80
+00:05:52,670 --> 00:05:56,998
+The clinician appointment view shows a daily schedule and quick actions.
+
+81
+00:05:56,998 --> 00:05:59,753
+Its controls include scheduling and appointment creation.
+
+82
+00:05:59,753 --> 00:06:02,507
+No real invitation or meeting is started.
+
+83
+00:06:03,070 --> 00:06:07,772
+The doctor profile separates personal details, professional details, and schedule information.
+
+84
+00:06:07,772 --> 00:06:12,902
+It complements the patient and scheduling pages within the same role workspace.
+
+85
+00:06:13,470 --> 00:06:16,049
+Now we'll open the student workspace.
+
+86
+00:06:16,049 --> 00:06:20,778
+This section shows the sample datasets, research projects and analytics screens.
+
+87
+00:06:21,336 --> 00:06:24,918
+The Student demo role opens the researcher workspace.
+
+88
+00:06:24,918 --> 00:06:29,843
+Its overview combines available datasets, active projects and an access-level summary.
+
+89
+00:06:29,843 --> 00:06:31,634
+These are built-in examples.
+
+90
+00:06:32,203 --> 00:06:38,233
+Available Datasets displays example research collections, descriptions, access labels and
+category filters.
+
+91
+00:06:38,233 --> 00:06:42,755
+View and download controls show the intended browsing workflow.
+
+92
+00:06:43,336 --> 00:06:47,590
+Research Projects groups the sample projects with status and progress indicators.
+
+93
+00:06:47,590 --> 00:06:53,004
+Each project has a details action, and a create-project control sits above the list.
+
+94
+00:06:53,570 --> 00:06:58,450
+Data Analytics presents example visualization types, including distribution and outcome
+charts.
+
+95
+00:06:58,450 --> 00:07:04,217
+The screen also provides filtering and analysis-tool entry points for the research workflow.
+
+96
+00:07:04,770 --> 00:07:08,209
+The student profile organizes personal, academic and research information.
+
+97
+00:07:08,209 --> 00:07:14,322
+Its summary and editing area use the same shared account layout as the other role profiles.
+
+98
+00:07:14,903 --> 00:07:18,574
+The student settings page provides another account-preferences entry point.
+
+99
+00:07:18,574 --> 00:07:23,876
+We inspect its available controls and leave every preference unchanged before switching roles.
+
+100
+00:07:24,436 --> 00:07:27,125
+Let's move to the administrator view.
+
+101
+00:07:27,125 --> 00:07:32,054
+We'll browse hospital management, registration requests and the sample reporting dashboards.
+
+102
+00:07:32,636 --> 00:07:36,212
+The Government demo role opens an administration overview.
+
+103
+00:07:36,212 --> 00:07:40,234
+It links hospital management, registration review and sample reporting.
+
+104
+00:07:40,234 --> 00:07:42,469
+The displayed counts are illustrative.
+
+105
+00:07:43,036 --> 00:07:46,513
+Hospitals provides the administration list and its management controls.
+
+106
+00:07:46,513 --> 00:07:51,534
+We browse the sample view without adding an institution or changing a registration.
+
+107
+00:07:52,103 --> 00:07:54,721
+Registrations is the administrator's request-review screen.
+
+108
+00:07:54,721 --> 00:07:58,649
+It provides the entry point for inspecting registration status.
+
+109
+00:07:58,649 --> 00:08:02,140
+We do not approve or reject any request.
+
+110
+00:08:02,703 --> 00:08:07,692
+Demographics presents sample population reporting, with visual summaries and filters.
+
+111
+00:08:07,692 --> 00:08:12,680
+The figures are examples, not measured population or public-health statistics.
+
+112
+00:08:13,236 --> 00:08:18,092
+Government Analytics expands the reporting interface with sample charts and filtering
+controls.
+
+113
+00:08:18,092 --> 00:08:22,138
+It completes the reporting portion of the administration workspace tour.
+
+114
+00:08:22,703 --> 00:08:26,431
+The administrator profile rounds out the role-specific account pages.
+
+115
+00:08:26,431 --> 00:08:32,645
+Next, we return to the homepage and complete SehatRelay's working synthetic visit and referral
+journey.
+
+116
+00:08:33,203 --> 00:08:35,261
+Now we'll complete the referral journey.
+
+117
+00:08:35,261 --> 00:08:39,721
+Watch how the original story becomes a reviewed note, then a submitted referral.
+
+118
+00:08:39,721 --> 00:08:42,465
+I'll point out the checks along the way.
+
+119
+00:08:43,036 --> 00:08:46,323
+The new visit journey can start directly on the homepage.
+
+120
+00:08:46,323 --> 00:08:49,610
+Load the fictional Tara example into the original narrative field.
+
+121
+00:08:49,610 --> 00:08:52,897
+Typing, pasting and voice text all use this editable field.
+
+122
+00:08:52,897 --> 00:08:59,142
+The story stays in its original wording, and the worker can review it before transferring it
+to a visit.
+
+123
+00:08:59,703 --> 00:09:06,328
+The microphone control opens a panel with a target field, recognition language and a review
+step before insertion.
+
+124
+00:09:06,328 --> 00:09:10,745
+This uses browser speech recognition, and is separate from installed Wispr Flow.
+
+125
+00:09:10,745 --> 00:09:14,794
+We are showing the controls, not claiming a hardware speech test.
+
+126
+00:09:14,794 --> 00:09:18,843
+No microphone recording or invented transcription is used in this video.
+
+127
+00:09:19,403 --> 00:09:24,102
+Review as a visit transfers the same narrative into the visit workspace.
+
+128
+00:09:24,102 --> 00:09:26,452
+We choose the ASHA demo role.
+
+129
+00:09:26,452 --> 00:09:31,151
+Document, Review with SunoSure, and Referral and timeline make the workflow explicit.
+
+130
+00:09:31,151 --> 00:09:35,067
+General AI extraction needs a configured server-side provider and key.
+
+131
+00:09:35,067 --> 00:09:41,333
+This recording uses the exact predefined Tara sample, rather than pretending a model extracted
+new information.
+
+132
+00:09:41,903 --> 00:09:46,720
+Use Wispr Flow focuses the narrative and displays instructions for the installed application.
+
+133
+00:09:46,720 --> 00:09:50,795
+The user starts Flow with their configured shortcut or mobile keyboard.
+
+134
+00:09:50,795 --> 00:09:55,983
+SehatRelay receives the inserted text, and does not start Flow or obtain its audio.
+
+135
+00:09:55,983 --> 00:10:00,058
+We do not simulate an installed-Flow dictation session in this recording.
+
+136
+00:10:00,636 --> 00:10:04,104
+SunoSure keeps the original narrative beside the proposed note.
+
+137
+00:10:04,104 --> 00:10:09,883
+In the Tara sample, reported fatigue and twenty-four weeks of pregnancy have matching source
+excerpts.
+
+138
+00:10:09,883 --> 00:10:12,966
+Symptom duration was not provided and remains blank.
+
+139
+00:10:12,966 --> 00:10:14,892
+This is a review aid.
+
+140
+00:10:14,892 --> 00:10:21,057
+Exact matching does not establish clinical correctness, and the worker remains responsible for
+checking each field.
+
+141
+00:10:21,636 --> 00:10:26,897
+We enter Demo PHC as the fictional receiving facility, then check all twelve fields.
+
+142
+00:10:26,897 --> 00:10:30,654
+Empty fields stay unknown and are explicitly reviewed that way.
+
+143
+00:10:30,654 --> 00:10:35,163
+This also illustrates the distinction between source-linked details and manually entered
+information.
+
+144
+00:10:35,163 --> 00:10:41,551
+Changing a field clears its verification, and changing the narrative requires the details to
+be checked again.
+
+145
+00:10:42,103 --> 00:10:47,207
+Continue to referral presents the patient identifier, referral reason, receiving facility and
+review count.
+
+146
+00:10:47,207 --> 00:10:51,583
+Save draft writes the fictional record to this isolated local server store.
+
+147
+00:10:51,583 --> 00:10:54,135
+The timeline begins with a draft entry.
+
+148
+00:10:54,135 --> 00:11:01,063
+This is a real save through the application API, while the local store remains separate from
+any deployed records.
+
+149
+00:11:01,636 --> 00:11:06,296
+Review and submit opens a final confirmation with the patient, facility and reason.
+
+150
+00:11:06,296 --> 00:11:09,522
+The worker can keep reviewing or confirm the handoff.
+
+151
+00:11:09,522 --> 00:11:13,466
+Completing the field review and clicking this confirmation are deliberate actions.
+
+152
+00:11:13,466 --> 00:11:17,767
+Speech entry itself never submits a referral or makes a clinical decision.
+
+153
+00:11:18,336 --> 00:11:21,917
+Confirm submission saves the referral and locks further worker edits.
+
+154
+00:11:21,917 --> 00:11:27,647
+The application shows that it was sent for clinician review, and the timeline records the
+transition.
+
+155
+00:11:27,647 --> 00:11:30,870
+The next step is acknowledgement by the receiving clinician.
+
+156
+00:11:30,870 --> 00:11:35,167
+We can open the clinician inbox using the app's explicit demo-role action.
+
+157
+00:11:35,736 --> 00:11:37,651
+The referral has been submitted.
+
+158
+00:11:37,651 --> 00:11:43,394
+Next, the clinician will open that same fictional record, review its source and acknowledge
+receipt.
+
+159
+00:11:43,969 --> 00:11:48,563
+The clinician inbox shows the submitted Tara referral in the same synthetic workspace.
+
+160
+00:11:48,563 --> 00:11:52,450
+This public role switch is a demo mechanism, not production authentication.
+
+161
+00:11:52,450 --> 00:11:58,811
+The clinician can open the handoff, read its source and inspect the reviewed note before
+recording a review.
+
+162
+00:11:59,369 --> 00:12:03,723
+The receiving clinician sees the original narrative alongside the verified note.
+
+163
+00:12:03,723 --> 00:12:08,868
+This preserves the worker's wording and makes the source available during the handoff.
+
+164
+00:12:08,868 --> 00:12:12,431
+The application does not diagnose, prescribe or decide treatment.
+
+165
+00:12:12,431 --> 00:12:17,180
+A qualified clinician remains responsible for clinical interpretation and any care decisions.
+
+166
+00:12:17,736 --> 00:12:21,482
+The clinician enters a review note and selects Acknowledge referral.
+
+167
+00:12:21,482 --> 00:12:25,977
+The API saves the new status, actor and timestamp in the timeline.
+
+168
+00:12:25,977 --> 00:12:28,225
+This completes the core worker-to-clinician handoff.
+
+169
+00:12:28,225 --> 00:12:35,717
+We now have an original story, a reviewed note, an explicit submission and visible
+confirmation that the clinician received it.
+
+170
+00:12:36,269 --> 00:12:41,912
+The clinician can continue with a follow-up note and mark the referral for follow-up.
+
+171
+00:12:41,912 --> 00:12:44,733
+The application records another explicit status transition.
+
+172
+00:12:44,733 --> 00:12:50,376
+These are administrative notes for a fictional demonstration, not patient instructions or
+treatment recommendations.
+
+173
+00:12:50,936 --> 00:12:54,171
+Closing the fictional referral adds the final timeline entry.
+
+174
+00:12:54,171 --> 00:12:59,204
+Draft, submission, acknowledgement, follow-up and closure remain visible as the history of
+this handoff.
+
+175
+00:12:59,204 --> 00:13:01,721
+The server controls which transitions are allowed.
+
+176
+00:13:01,721 --> 00:13:07,832
+We can return to the worker role and refresh the referral list to confirm the saved outcome.
+
+177
+00:13:08,403 --> 00:13:11,642
+Back in the ASHA demo role, refresh the list.
+
+178
+00:13:11,642 --> 00:13:15,241
+The closed Tara referral is still available in this workspace.
+
+179
+00:13:15,241 --> 00:13:18,840
+The worker can see the outcome without repeating the narrative.
+
+180
+00:13:18,840 --> 00:13:26,039
+Device draft recovery, server saves and a visible status history support this synthetic
+workflow, while a real deployment still needs
+
+181
+00:13:26,039 --> 00:13:27,838
+production identity and privacy work.
+
+182
+00:13:28,403 --> 00:13:32,545
+That completes the application tour and the synthetic referral journey.
+
+183
+00:13:32,545 --> 00:13:35,030
+CareFolio brings the role workspaces together.
+
+184
+00:13:35,030 --> 00:13:39,587
+SehatRelay connects the original visit story, human review and clinician acknowledgement.
+
+185
+00:13:39,587 --> 00:13:46,628
+The next step is supervised workflow testing with frontline workers and clinicians before any
+approved patient pilot.
