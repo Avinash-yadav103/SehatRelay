@@ -1,0 +1,55 @@
+CareFolio prototype Use synthetic patient information only.
+Skip to content
+CareFolio
+Voice visits
+CareFolio home
+Dashboard
+Demo role
+Choose role
+ASHA worker
+Clinician
+Use synthetic patient information only. A hackathon prototype. Demo roles are not production authentication.
+Overview
+Visit workspace
+Referrals
+Local demo workspace
+VOICE VISIT WORKSPACE
+A clearer path
+to the next person.
+
+Document a fictional visit, check the details, and keep the handoff moving.
+
+Start a synthetic visit
+Draft visits
+0
+Awaiting review
+0
+Acknowledged
+0
+Follow-up needed
+0
+
+Counts reflect server records visible to this demo role. Unsynced device drafts are not included.
+
+A THREE-MINUTE WALKTHROUGH
+Start with Tara-01.
+
+Load the fictional maternal-care example in a new visit. Review its missing duration, verify the note, then submit to Demo PHC.
+
+Switch the demo role to Clinician to acknowledge the referral.
+
+01Document the visit
+02Review with SunoSure
+03Submit and follow through
+CareFolio Â· SehatRelay visits
+
+A clearer story. A connected handoff.
+
+Explore CareFolio â†—
+
+Synthetic prototype Â· No medical validation or certification.
+
+Device draft recovery works offline. Saving and review require the local server.
+
+Clear device draft
+Voice input

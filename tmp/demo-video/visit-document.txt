@@ -1,0 +1,66 @@
+CareFolio prototype Use synthetic patient information only.
+Skip to content
+CareFolio
+Voice visits
+CareFolio home
+Dashboard
+Demo role
+Choose role
+ASHA worker
+Clinician
+Use synthetic patient information only. A hackathon prototype. Demo roles are not production authentication.
+Overview
+Visit workspace
+Referrals
+Local demo workspace
+NEW SYNTHETIC VISIT
+Tell the visit story.
+Draft
+Saved on this device Â· not synced
+1
+Document
+2
+Review with SunoSure
+3
+Referral & timeline
+Visit narrative
+Original text
+
+Speak with your installed Flow app or type. Keep the original words, then review before preparing a note.
+
+Dictate with microphone
+Use Wispr Flow
+Type or paste
+Visit narrative Â· synthetic information only
+Open manual template (no AI request)
+Text stays in its original script.
+0 / 15,000
+Generate structured note
+NEED A PLACE TO START?
+Try a fictional visit.
+
+Practice with English, Hindi or Hinglish. These examples are synthetic, not clinical validation.
+
+Practice narrative
+Tara-01 · original Hinglish fixture
+Mina-02 · English
+रीवा-03 · Hindi
+Nila-04 · Hinglish with conflicting weeks
+Demo patient Tara-01. Aaj pregnancy follow-up visit hai. Patient ne thakan batayi. Pregnancy 24 weeks hai. Clinician review ke liye referral chahiye.
+Load fictional example
+AI extraction requires server credentials. Without AI, only the original Tara-01 fixture has predefined fields; use manual entry for the others.
+
+Configured AI can extract new Hindi, English and Hinglish narratives with exact source excerpts. All results need human review. Without credentials, or if the service fails, a labeled manual template is available. Generation replaces edited fields.
+
+CareFolio Â· SehatRelay visits
+
+A clearer story. A connected handoff.
+
+Explore CareFolio â†—
+
+Synthetic prototype Â· No medical validation or certification.
+
+Device draft recovery works offline. Saving and review require the local server.
+
+Clear device draft
+Voice input

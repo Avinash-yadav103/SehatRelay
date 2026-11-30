@@ -1,0 +1,1552 @@
+[
+  {
+    "page": 1,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 1,
+    "text": "01   Submission pitch",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 1,
+    "text": "SehatRelay",
+    "bbox": [
+      58,
+      143,
+      778,
+      231
+    ]
+  },
+  {
+    "page": 1,
+    "text": "A clearer handoff<br/>from visit to clinician",
+    "bbox": [
+      62,
+      260,
+      742,
+      368
+    ]
+  },
+  {
+    "page": 1,
+    "text": "Voice visit documentation and human review<br/>inside CareFolio",
+    "bbox": [
+      64,
+      417,
+      719,
+      487
+    ]
+  },
+  {
+    "page": 1,
+    "text": "Scaler Hackathon",
+    "bbox": [
+      64,
+      585,
+      714,
+      611.4
+    ]
+  },
+  {
+    "page": 1,
+    "text": "Synthetic-data prototype",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 2,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 2,
+    "text": "02   Problem",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 2,
+    "text": "The visit story needs to<br/>survive the handoff",
+    "bbox": [
+      58,
+      94,
+      1218,
+      202
+    ]
+  },
+  {
+    "page": 2,
+    "text": "01",
+    "bbox": [
+      58,
+      263,
+      148,
+      310.52
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Documenting the visit",
+    "bbox": [
+      170,
+      263,
+      540,
+      298.64
+    ]
+  },
+  {
+    "page": 2,
+    "text": "A worker needs to turn a conversation into a record another professional can review.",
+    "bbox": [
+      576,
+      263,
+      1201,
+      326.36
+    ]
+  },
+  {
+    "page": 2,
+    "text": "02",
+    "bbox": [
+      58,
+      383,
+      148,
+      430.52
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Checking the details",
+    "bbox": [
+      170,
+      383,
+      540,
+      418.64
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Missing information and unsupported entries need to be visible before submission.",
+    "bbox": [
+      576,
+      383,
+      1201,
+      446.36
+    ]
+  },
+  {
+    "page": 2,
+    "text": "03",
+    "bbox": [
+      58,
+      503,
+      148,
+      550.52
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Knowing it was received",
+    "bbox": [
+      170,
+      503,
+      540,
+      538.64
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Sending a referral alone does not tell the worker whether a clinician reviewed it.",
+    "bbox": [
+      576,
+      503,
+      1201,
+      566.36
+    ]
+  },
+  {
+    "page": 2,
+    "text": "Problem hypothesis for workflow interviews. No measured time-saving or clinical outcome claim.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 3,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 3,
+    "text": "03   Users",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 3,
+    "text": "One handoff, two accountable users",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 3,
+    "text": "ASHA / community health worker",
+    "bbox": [
+      58,
+      244,
+      606,
+      284.92
+    ]
+  },
+  {
+    "page": 3,
+    "text": "Capture the original visit narrative.<br/>Review each field and unknown detail.<br/>Submit a referral and track its status.",
+    "bbox": [
+      58,
+      306,
+      583,
+      441
+    ]
+  },
+  {
+    "page": 3,
+    "text": "Receiving clinician",
+    "bbox": [
+      700,
+      244,
+      1200,
+      284.92
+    ]
+  },
+  {
+    "page": 3,
+    "text": "Read the narrative alongside the note.<br/>Add a review note and acknowledge receipt.<br/>Record follow-up or closure.",
+    "bbox": [
+      700,
+      306,
+      1220,
+      486
+    ]
+  },
+  {
+    "page": 3,
+    "text": "Initial focus",
+    "bbox": [
+      58,
+      540,
+      278,
+      567.72
+    ]
+  },
+  {
+    "page": 3,
+    "text": "A community visit referred to a primary health centre.",
+    "bbox": [
+      307,
+      535,
+      1182,
+      573.28
+    ]
+  },
+  {
+    "page": 3,
+    "text": "The current role selector is for the synthetic demo. Production staff identity is a future requirement.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 4,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 4,
+    "text": "04   Product workflow",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 4,
+    "text": "A review step before every referral",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 4,
+    "text": "01",
+    "bbox": [
+      58,
+      263,
+      268,
+      338.24
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Capture",
+    "bbox": [
+      58,
+      375,
+      273,
+      409.32
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Speak or type<br/>the visit narrative.",
+    "bbox": [
+      58,
+      435,
+      270,
+      505
+    ]
+  },
+  {
+    "page": 4,
+    "text": "02",
+    "bbox": [
+      295,
+      263,
+      505,
+      338.24
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Structure",
+    "bbox": [
+      295,
+      375,
+      510,
+      409.32
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Use the sample,<br/>manual entry or<br/>configured AI.",
+    "bbox": [
+      295,
+      435,
+      507,
+      540
+    ]
+  },
+  {
+    "page": 4,
+    "text": "03",
+    "bbox": [
+      532,
+      263,
+      742,
+      338.24
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Review",
+    "bbox": [
+      532,
+      375,
+      747,
+      409.32
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Check source text<br/>and mark every<br/>field reviewed.",
+    "bbox": [
+      532,
+      435,
+      744,
+      540
+    ]
+  },
+  {
+    "page": 4,
+    "text": "04",
+    "bbox": [
+      769,
+      263,
+      979,
+      338.24
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Submit",
+    "bbox": [
+      769,
+      375,
+      984,
+      409.32
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Confirm referral<br/>details and save<br/>the handoff.",
+    "bbox": [
+      769,
+      435,
+      981,
+      540
+    ]
+  },
+  {
+    "page": 4,
+    "text": "05",
+    "bbox": [
+      1006,
+      263,
+      1216,
+      338.24
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Acknowledge",
+    "bbox": [
+      1006,
+      375,
+      1221,
+      409.32
+    ]
+  },
+  {
+    "page": 4,
+    "text": "Clinician reviews<br/>and records<br/>receipt.",
+    "bbox": [
+      1006,
+      435,
+      1218,
+      540
+    ]
+  },
+  {
+    "page": 4,
+    "text": "The original narrative remains available during review and in the clinician referral view.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 5,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 5,
+    "text": "05   SunoSure review",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Every proposed detail needs a source",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Predefined Tara-01 sample",
+    "bbox": [
+      58,
+      220,
+      678,
+      249.04
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Demo patient Tara-01. Aaj pregnancy follow-up visit hai. Patient ne thakan batayi. Pregnancy 24 weeks hai. Clinician review ke liye referral chahiye.",
+    "bbox": [
+      58,
+      275,
+      623,
+      447
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Reported concern",
+    "bbox": [
+      733,
+      229,
+      1203,
+      254.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Patient ne thakan batayi",
+    "bbox": [
+      733,
+      264,
+      1208,
+      300.96
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Exact excerpt from the narrative",
+    "bbox": [
+      733,
+      308,
+      1208,
+      333.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Maternal context",
+    "bbox": [
+      733,
+      355,
+      1203,
+      380.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Pregnancy 24 weeks hai",
+    "bbox": [
+      733,
+      390,
+      1208,
+      426.96
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Exact excerpt from the narrative",
+    "bbox": [
+      733,
+      434,
+      1208,
+      459.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Symptom duration",
+    "bbox": [
+      733,
+      481,
+      1203,
+      506.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Not provided",
+    "bbox": [
+      733,
+      516,
+      1208,
+      552.96
+    ]
+  },
+  {
+    "page": 5,
+    "text": "Leave unknown and confirm review",
+    "bbox": [
+      733,
+      560,
+      1208,
+      585.08
+    ]
+  },
+  {
+    "page": 5,
+    "text": "SunoSure flags omissions and source mismatches.<br/>Editing the narrative clears field verification.",
+    "bbox": [
+      58,
+      535,
+      643,
+      597
+    ]
+  },
+  {
+    "page": 5,
+    "text": "This exact sample is predefined. Source matching supports review and does not establish clinical correctness.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 6,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 6,
+    "text": "06   Voice and AI",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Voice entry and AI extraction are separate",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Installed Wispr Flow",
+    "bbox": [
+      58,
+      235,
+      363,
+      270.64
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Inserts dictated text into the editable field using the user's configured shortcut or keyboard.",
+    "bbox": [
+      400,
+      235,
+      865,
+      295
+    ]
+  },
+  {
+    "page": 6,
+    "text": "The app does not invoke Flow or receive its audio.",
+    "bbox": [
+      919,
+      235,
+      1219,
+      291
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Browser microphone",
+    "bbox": [
+      58,
+      373,
+      363,
+      408.64
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Uses the browser speech service with a permission prompt and transcript review before insertion.",
+    "bbox": [
+      400,
+      373,
+      865,
+      463
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Browser support and usually network access are needed.",
+    "bbox": [
+      919,
+      373,
+      1219,
+      429
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Structured extraction",
+    "bbox": [
+      58,
+      511,
+      363,
+      546.64
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Server adapter accepts a configured provider, model and key. Proposed fields require review.",
+    "bbox": [
+      400,
+      511,
+      865,
+      571
+    ]
+  },
+  {
+    "page": 6,
+    "text": "No live AI key in the documented release. Sample and manual modes work without one.",
+    "bbox": [
+      919,
+      511,
+      1219,
+      595
+    ]
+  },
+  {
+    "page": 6,
+    "text": "Real microphone, installed Flow and speech-language accuracy were not tested in the release environment.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 7,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 7,
+    "text": "07   Referral tracking",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Acknowledgement completes<br/>the handoff",
+    "bbox": [
+      58,
+      94,
+      1218,
+      202
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Draft",
+    "bbox": [
+      58,
+      291,
+      278,
+      324.0
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Worker prepares",
+    "bbox": [
+      58,
+      338,
+      273,
+      364.4
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Submitted",
+    "bbox": [
+      295,
+      291,
+      515,
+      324.0
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Worker confirms",
+    "bbox": [
+      295,
+      338,
+      510,
+      364.4
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Acknowledged",
+    "bbox": [
+      532,
+      291,
+      752,
+      324.0
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Clinician reviews",
+    "bbox": [
+      532,
+      338,
+      747,
+      364.4
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Follow-up",
+    "bbox": [
+      769,
+      291,
+      989,
+      324.0
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Progress recorded",
+    "bbox": [
+      769,
+      338,
+      984,
+      364.4
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Closed",
+    "bbox": [
+      1006,
+      291,
+      1226,
+      324.0
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Handoff concluded",
+    "bbox": [
+      1006,
+      338,
+      1221,
+      364.4
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Visible history",
+    "bbox": [
+      58,
+      453,
+      558,
+      491.28
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Each status change records an actor and timestamp.<br/>Clinician acknowledgement requires a review note.",
+    "bbox": [
+      58,
+      509,
+      608,
+      653
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Deliberate actions",
+    "bbox": [
+      700,
+      453,
+      1200,
+      491.28
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Submission needs explicit confirmation.<br/>The server rejects invalid status transitions.",
+    "bbox": [
+      700,
+      509,
+      1215,
+      581
+    ]
+  },
+  {
+    "page": 7,
+    "text": "Implemented synthetic referral workflow. Acknowledged referrals can also close directly.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 8,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 8,
+    "text": "08   Technical approach",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 8,
+    "text": "A persistent record behind the workflow",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Browser workspace",
+    "bbox": [
+      58,
+      231,
+      383,
+      269.28
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Next.js / React interface",
+    "bbox": [
+      418,
+      231,
+      1193,
+      264.0
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Editable narratives, device draft recovery and optional browser dictation.",
+    "bbox": [
+      418,
+      277,
+      1193,
+      308
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Application server",
+    "bbox": [
+      58,
+      367,
+      383,
+      405.28
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Validated referral API",
+    "bbox": [
+      418,
+      367,
+      1193,
+      400.0
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Field verification, demo workspace permissions, revision checks and explicit status rules.",
+    "bbox": [
+      418,
+      413,
+      1193,
+      475
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Hosted persistence",
+    "bbox": [
+      58,
+      503,
+      383,
+      541.28
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Neon Postgres on Vercel",
+    "bbox": [
+      418,
+      503,
+      1193,
+      536.0
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Atomic record and timeline updates, duplicate submission handling and durable reads.",
+    "bbox": [
+      418,
+      549,
+      1193,
+      611
+    ]
+  },
+  {
+    "page": 8,
+    "text": "Local mode uses a JSON file. Hosted mode requires Postgres. Demo sessions are not production authentication.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 9,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 9,
+    "text": "09   Build evidence",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 9,
+    "text": "A working synthetic handoff",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 9,
+    "text": "11 / 11",
+    "bbox": [
+      58,
+      223,
+      528,
+      311
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Local automated tests passed",
+    "bbox": [
+      61,
+      323,
+      566,
+      358.64
+    ]
+  },
+  {
+    "page": 9,
+    "text": "38 routes",
+    "bbox": [
+      700,
+      223,
+      1200,
+      311
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Passed live HTTP checks",
+    "bbox": [
+      705,
+      323,
+      1205,
+      358.64
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Verified in the release record",
+    "bbox": [
+      58,
+      429,
+      613,
+      460.68
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Referral submission and clinician acknowledgement.<br/>Real Postgres concurrency and durability checks.<br/>Production build and focused TypeScript checks.",
+    "bbox": [
+      58,
+      477,
+      618,
+      582
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Still to validate",
+    "bbox": [
+      700,
+      429,
+      1200,
+      460.68
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Real voice use, language quality and browser usability.<br/>Live model extraction and a real-user pilot.<br/>Docker startup. Legacy repository type errors remain.",
+    "bbox": [
+      700,
+      477,
+      1220,
+      617
+    ]
+  },
+  {
+    "page": 9,
+    "text": "Source: repository VALIDATION.md, final release dated 28 November 2026.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 10,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 10,
+    "text": "10   Pilot plan",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Test the workflow before a patient pilot",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 10,
+    "text": "1",
+    "bbox": [
+      58,
+      231,
+      143,
+      287.76
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Workflow interviews",
+    "bbox": [
+      171,
+      231,
+      541,
+      266.64
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Review the handoff with ASHA workers and receiving clinicians. Identify missing steps and unnecessary work.",
+    "bbox": [
+      585,
+      231,
+      1210,
+      295
+    ]
+  },
+  {
+    "page": 10,
+    "text": "2",
+    "bbox": [
+      58,
+      359,
+      143,
+      415.76
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Synthetic usability sessions",
+    "bbox": [
+      171,
+      359,
+      541,
+      394.64
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Observe completion, corrections and clinician understanding using fictional narratives and local-language reviewers.",
+    "bbox": [
+      585,
+      359,
+      1210,
+      423
+    ]
+  },
+  {
+    "page": 10,
+    "text": "3",
+    "bbox": [
+      58,
+      487,
+      143,
+      543.76
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Partner readiness review",
+    "bbox": [
+      171,
+      487,
+      541,
+      522.64
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Add staff identity and access controls. Review retention, provider privacy, security and the clinical deployment process.",
+    "bbox": [
+      585,
+      487,
+      1210,
+      551
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Proposed measures: completion time, correction rate, missing fields and time to acknowledgement.",
+    "bbox": [
+      58,
+      626,
+      1218,
+      651.08
+    ]
+  },
+  {
+    "page": 10,
+    "text": "Proposed next steps. No users, clinical outcomes or pilot results are claimed.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 11,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 11,
+    "text": "11   Adoption hypothesis",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Start with one referral network",
+    "bbox": [
+      58,
+      94,
+      1218,
+      148
+    ]
+  },
+  {
+    "page": 11,
+    "text": "First partner",
+    "bbox": [
+      58,
+      232,
+      393,
+      261.04
+    ]
+  },
+  {
+    "page": 11,
+    "text": "A primary health centre<br/>and its community workers",
+    "bbox": [
+      58,
+      285,
+      578,
+      379
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Potential sponsor",
+    "bbox": [
+      720,
+      232,
+      1190,
+      261.04
+    ]
+  },
+  {
+    "page": 11,
+    "text": "A health NGO or<br/>programme operator",
+    "bbox": [
+      720,
+      285,
+      1210,
+      379
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Adoption path",
+    "bbox": [
+      58,
+      460,
+      338,
+      493.0
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Synthetic demonstration, supervised workflow trial, then a partner-led decision on a real-data pilot.",
+    "bbox": [
+      400,
+      456,
+      1210,
+      528
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Sustainability",
+    "bbox": [
+      58,
+      552,
+      338,
+      585.0
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Test programme-level funding for setup, training and support. Pricing and willingness to pay remain unvalidated.",
+    "bbox": [
+      400,
+      548,
+      1210,
+      618
+    ]
+  },
+  {
+    "page": 11,
+    "text": "Business and adoption hypotheses. No customers, revenue, signed partners or market-size estimate are claimed.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  },
+  {
+    "page": 12,
+    "text": "CareFolio / SehatRelay",
+    "bbox": [
+      58,
+      32,
+      558,
+      53.120000000000005
+    ]
+  },
+  {
+    "page": 12,
+    "text": "12   Try the prototype",
+    "bbox": [
+      870,
+      33,
+      1220,
+      52.8
+    ]
+  },
+  {
+    "page": 12,
+    "text": "Keep the visit story<br/>with the referral",
+    "bbox": [
+      58,
+      124,
+      1218,
+      280
+    ]
+  },
+  {
+    "page": 12,
+    "text": "We are seeking a frontline care partner to test whether the<br/>reviewed note is clear and the acknowledgement is useful.",
+    "bbox": [
+      62,
+      325,
+      1197,
+      409
+    ]
+  },
+  {
+    "page": 12,
+    "text": "Open the synthetic demo",
+    "bbox": [
+      62,
+      457,
+      862,
+      491.32
+    ]
+  },
+  {
+    "page": 12,
+    "text": "sehatrelay-avinash-yadav103s-projects.vercel.app",
+    "bbox": [
+      62,
+      503,
+      1212,
+      534.68
+    ]
+  },
+  {
+    "page": 12,
+    "text": "Source code: github.com/Avinash-yadav103/SehatRelay",
+    "bbox": [
+      62,
+      576,
+      1212,
+      605.04
+    ]
+  },
+  {
+    "page": 12,
+    "text": "Synthetic data only. Clinical decisions remain with qualified professionals.",
+    "bbox": [
+      58,
+      668,
+      1218,
+      685.16
+    ]
+  }
+]

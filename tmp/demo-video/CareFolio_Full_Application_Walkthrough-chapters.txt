@@ -1,0 +1,48 @@
+00:00 CareFolio / SehatRelay
+00:21 One application / Four role workspaces
+00:44 Account setup / Registration
+00:55 Account setup / Medical information
+01:07 Built-in demo login / Patient
+01:23 Patient / Overview
+01:33 Patient / Medical records
+01:47 Patient / Access control
+01:57 Patient / Appointments
+02:07 Patient / Appointment booking
+02:17 Patient / Health tracking
+02:27 Patient / Vaccinations
+02:37 Patient / Access logs
+02:48 Patient / Profile
+02:59 Doctor / Patient and scheduling overview
+03:11 Doctor / Records
+03:21 Doctor / Medical records workspace
+03:31 Doctor / Patients
+03:40 Doctor / Appointments
+03:50 Doctor / Profile
+04:01 Student / Research overview
+04:12 Student / Datasets
+04:23 Student / Projects
+04:33 Student / Analytics
+04:44 Student / Profile and settings
+04:54 Student / Settings
+05:04 Government / Administration overview
+05:14 Government / Hospitals
+05:23 Government / Registrations
+05:34 Government / Demographics
+05:45 Government / Analytics
+05:54 Government / Profile
+06:05 SehatRelay / Capture the original story
+06:21 Voice entry / Review before insertion
+06:41 SehatRelay / Document a visit
+07:03 Text entry / Installed Wispr Flow
+07:22 SunoSure / Inspect source and missing details
+07:43 SunoSure / Verify all 12 fields
+08:04 Referral / Save a server draft
+08:23 Referral / Explicit submission review
+08:40 Referral / Submitted and locked for review
+08:57 Clinician / Open the submitted referral
+09:13 Clinician / Read the original source
+09:31 Clinician / Acknowledgement recorded
+09:50 Clinician / Follow-up status
+10:04 Referral / Completed timeline
+10:22 ASHA / Confirm the saved outcome
+10:42 CareFolio / Voice, review, relay

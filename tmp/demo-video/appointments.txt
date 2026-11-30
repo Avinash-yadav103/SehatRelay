@@ -1,0 +1,77 @@
+CareFolio prototype Use synthetic patient information only.
+CareFolio
+
+VOICE. REVIEW. RELAY.
+
+Overview
+Medical Records
+Access Control
+Appointments
+Access Logs
+Voice visits
+Referrals
+Settings
+Logout
+Synthetic prototype
+Browser microphone available in text fields
+YOUR CAREFOLIO WORKSPACE
+Appointments
+Voice visit
+John Doe
+3
+Appointments
+Manage your healthcare appointments
+Book Appointment
+Upcoming Appointments
+Dr. Sarah Johnson
+
+General Physician
+
+2023-06-25, 10:00 AM
+City General Hospital
+
+Notes: Annual check-up appointment
+
+Reschedule
+Dr. Michael Chen
+
+Cardiologist
+
+2023-07-05, 2:30 PM
+Virtual Appointment
+
+Notes: Follow-up on recent test results
+
+Join
+Reschedule
+Past Appointments
+Dr. Emily Wong
+
+Dermatologist
+
+2023-05-15, 11:15 AM
+Completed
+
+Summary: Diagnosed with contact dermatitis. Prescribed topical corticosteroid cream.
+
+Dr. Robert Miller
+
+Neurologist
+
+2023-04-22, 9:30 AM
+Completed
+
+Summary: Diagnosed with tension headaches. Recommended stress management techniques and prescribed pain relievers.
+
+Canceled Appointments
+Dr. Lisa Patel
+
+Endocrinologist
+
+2023-03-10, 3:45 PM
+Canceled
+
+Reason: Doctor unavailable due to emergency
+
+SOS demo
+Voice input

@@ -1,0 +1,97 @@
+CareFolio prototype Use synthetic patient information only.
+CareFolio
+Voice enabled care
+Voice visits
+Referrals
+Dashboard
+Sign in
+CAREFOLIO · NOW WITH SEHATRELAY VOICE VISITS
+Care begins with
+your words.
+
+A familiar place for records, appointments and care.
+Now with microphone dictation and a clearer path from visit to referral.
+
+Try voice input
+Open your dashboard ↗
+START A FICTIONAL VISIT
+Tell the story.
+Keep the meaning.
+
+Use the in-app microphone, installed Wispr Flow or your keyboard. Review every word before it becomes a note.
+
+Microphone: your browser’s speech service, with a review step.
+Wispr Flow: focus the field and use your installed app’s shortcut.
+Typing and pasting work in the same field.
+
+No diagnosis or automated clinical decisions. Browser speech may process audio remotely. Language quality has not been tested.
+
+Explore visits and SunoSure
+Synthetic visit narrative
+What happened during the visit?
+Use microphone
+Use installed Wispr Flow
+
+Saved on this device · synthetic information only
+
+Clear home draft
+Load Tara-01 example
+Review as a visit
+
+Configured AI can prepare source-linked notes for new narratives. Without AI, the exact Tara-01 fixture has predefined fields and other narratives use a manual template.
+
+SEHATRELAY INSIDE CAREFOLIO
+One visit.
+A connected next step.
+01
+Document
+
+Speak or type a synthetic visit. Keep its original narrative.
+
+02
+Verify
+
+Review source excerpts and missing details with SunoSure.
+
+03
+Hand off
+
+Submit a reviewed referral. A clinician acknowledges and follows up.
+
+Start a voice visit
+THE WHOLE CAREFOLIO WORKSPACE
+Different roles.
+The same connected care.
+
+Existing account and backend configuration apply to the role dashboards. The synthetic visit workflow can be explored separately.
+
+For patients
+
+Your records, appointments and sharing permissions in one place.
+
+Open workspace
+For clinicians
+
+Review records, manage appointments and follow patient handoffs.
+
+Open workspace
+For researchers
+
+Explore the existing student workspace and dataset tools.
+
+Open workspace
+For administrators
+
+Access the existing government workspace and reporting screens.
+
+Open workspace
+CareFolio
+
+Voice. Review. Relay.
+
+Sign in
+Register
+Voice visits
+Referrals
+Prototype · Use synthetic information only. No healthcare compliance certification is claimed.
+Voice input

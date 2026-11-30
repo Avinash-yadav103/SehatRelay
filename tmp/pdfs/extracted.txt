@@ -1,0 +1,230 @@
+CareFolio / SehatRelay
+01 Submission pitch
+SehatRelay
+A clearer handoff
+from visit to clinician
+Voice visit documentation and human review
+inside CareFolio
+Scaler Hackathon
+Synthetic-data prototype
+
+
+CareFolio / SehatRelay
+02 Problem
+The visit story needs to
+survive the handoff
+01
+Documenting the visit
+A worker needs to turn a conversation into a record
+another professional can review.
+02
+Checking the details
+Missing information and unsupported entries need to be
+visible before submission.
+03
+Knowing it was received
+Sending a referral alone does not tell the worker whether a
+clinician reviewed it.
+Problem hypothesis for workflow interviews. No measured time-saving or clinical outcome claim.
+
+
+CareFolio / SehatRelay
+03 Users
+One handoff, two accountable users
+ASHA / community health worker
+Capture the original visit narrative.
+Review each field and unknown detail.
+Submit a referral and track its status.
+Receiving clinician
+Read the narrative alongside the note.
+Add a review note and acknowledge
+receipt.
+Record follow-up or closure.
+Initial focus
+A community visit referred to a primary health centre.
+The current role selector is for the synthetic demo. Production staff identity is a future requirement.
+
+
+CareFolio / SehatRelay
+04 Product workflow
+A review step before every referral
+01
+Capture
+Speak or type
+the visit narrative.
+02
+Structure
+Use the sample,
+manual entry or
+configured AI.
+03
+Review
+Check source text
+and mark every
+field reviewed.
+04
+Submit
+Confirm referral
+details and save
+the handoff.
+05
+Acknowledge
+Clinician reviews
+and records
+receipt.
+The original narrative remains available during review and in the clinician referral view.
+
+
+CareFolio / SehatRelay
+05 SunoSure review
+Every proposed detail needs a source
+Predefined Tara-01 sample
+Demo patient Tara-01. Aaj pregnancy
+follow-up visit hai. Patient ne thakan batayi.
+Pregnancy 24 weeks hai. Clinician review ke
+liye referral chahiye.
+Reported concern
+Patient ne thakan batayi
+Exact excerpt from the narrative
+Maternal context
+Pregnancy 24 weeks hai
+Exact excerpt from the narrative
+Symptom duration
+Not provided
+Leave unknown and confirm review
+SunoSure flags omissions and source mismatches.
+Editing the narrative clears field verification.
+This exact sample is predefined. Source matching supports review and does not establish clinical correctness.
+
+
+CareFolio / SehatRelay
+06 Voice and AI
+Voice entry and AI extraction are separate
+Installed Wispr Flow
+Inserts dictated text into the editable field using
+the user's configured shortcut or keyboard.
+The app does not invoke Flow or
+receive its audio.
+Browser microphone
+Uses the browser speech service with a
+permission prompt and transcript review before
+insertion.
+Browser support and usually
+network access are needed.
+Structured extraction
+Server adapter accepts a configured provider,
+model and key. Proposed fields require review.
+No live AI key in the documented
+release. Sample and manual
+modes work without one.
+Real microphone, installed Flow and speech-language accuracy were not tested in the release environment.
+
+
+CareFolio / SehatRelay
+07 Referral tracking
+Acknowledgement completes
+the handoff
+Draft
+Worker prepares
+Submitted
+Worker confirms
+Acknowledged
+Clinician reviews
+Follow-up
+Progress recorded
+Closed
+Handoff concluded
+Visible history
+Each status change records an actor and
+timestamp.
+Clinician acknowledgement requires a review
+note.
+Deliberate actions
+Submission needs explicit confirmation.
+The server rejects invalid status transitions.
+Implemented synthetic referral workflow. Acknowledged referrals can also close directly.
+
+
+CareFolio / SehatRelay
+08 Technical approach
+A persistent record behind the workflow
+Browser workspace
+Next.js / React interface
+Editable narratives, device draft recovery and optional browser dictation.
+Application server
+Validated referral API
+Field verification, demo workspace permissions, revision checks and explicit
+status rules.
+Hosted persistence
+Neon Postgres on Vercel
+Atomic record and timeline updates, duplicate submission handling and
+durable reads.
+Local mode uses a JSON file. Hosted mode requires Postgres. Demo sessions are not production authentication.
+
+
+CareFolio / SehatRelay
+09 Build evidence
+A working synthetic handoff
+11 / 11
+Local automated tests passed
+38 routes
+Passed live HTTP checks
+Verified in the release record
+Referral submission and clinician acknowledgement.
+Real Postgres concurrency and durability checks.
+Production build and focused TypeScript checks.
+Still to validate
+Real voice use, language quality and browser
+usability.
+Live model extraction and a real-user pilot.
+Docker startup. Legacy repository type errors remain.
+Source: repository VALIDATION.md, final release dated 28 November 2026.
+
+
+CareFolio / SehatRelay
+10 Pilot plan
+Test the workflow before a patient pilot
+1
+Workflow interviews
+Review the handoff with ASHA workers and receiving
+clinicians. Identify missing steps and unnecessary work.
+2
+Synthetic usability sessions
+Observe completion, corrections and clinician understanding
+using fictional narratives and local-language reviewers.
+3
+Partner readiness review
+Add staff identity and access controls. Review retention,
+provider privacy, security and the clinical deployment process.
+Proposed measures: completion time, correction rate, missing fields and time to acknowledgement.
+Proposed next steps. No users, clinical outcomes or pilot results are claimed.
+
+
+CareFolio / SehatRelay
+11 Adoption hypothesis
+Start with one referral network
+First partner
+A primary health centre
+and its community workers
+Potential sponsor
+A health NGO or
+programme operator
+Adoption path
+Synthetic demonstration, supervised workflow trial, then a partner-led
+decision on a real-data pilot.
+Sustainability
+Test programme-level funding for setup, training and support. Pricing
+and willingness to pay remain unvalidated.
+Business and adoption hypotheses. No customers, revenue, signed partners or market-size estimate are claimed.
+
+
+CareFolio / SehatRelay
+12 Try the prototype
+Keep the visit story
+with the referral
+We are seeking a frontline care partner to test whether the
+reviewed note is clear and the acknowledgement is useful.
+Open the synthetic demo
+sehatrelay-avinash-yadav103s-projects.vercel.app
+Source code: github.com/Avinash-yadav103/SehatRelay
+Synthetic data only. Clinical decisions remain with qualified professionals.

@@ -1,0 +1,15 @@
+00:00 CareFolio / SehatRelay
+00:12 One application / Four role workspaces
+00:22 Built-in demo login / Patient
+00:29 Patient / Medical records
+00:40 Doctor / Patient and scheduling overview
+00:50 SehatRelay / Capture the original story
+01:00 Voice entry / Review before insertion
+01:13 SehatRelay / Document a visit
+01:24 SunoSure / Inspect source and missing details
+01:35 SunoSure / Verify all 12 fields
+01:56 Referral / Explicit submission review
+02:06 Referral / Submitted and locked for review
+02:23 Clinician / Open the submitted referral
+02:31 Clinician / Acknowledgement recorded
+02:41 CareFolio / Voice, review, relay

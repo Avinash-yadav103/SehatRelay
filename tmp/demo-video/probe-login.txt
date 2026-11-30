@@ -1,0 +1,25 @@
+CareFolio prototype Use synthetic patient information only.
+CareFolio
+Home
+Voice visits
+Referrals
+Dashboard
+Sign in
+Select User Type
+Patient
+Doctor
+Admin/Government
+Student
+Login
+Register
+Verification Method
+Aadhar Number
+Mobile Number
+Aadhar Number
+Password
+Login
+
+For demonstration purposes:
+
+Skip Verification & Login Directly
+Voice input

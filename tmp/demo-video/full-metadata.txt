@@ -1,0 +1,244 @@
+;FFMETADATA1
+title=CareFolio Full Application Walkthrough
+artist=CareFolio / SehatRelay
+comment=Edited local screen capture using synthetic and built-in sample data. English narration uses Microsoft Zira. Some screen states are held for readability.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=21733
+title=CareFolio / SehatRelay
+[CHAPTER]
+TIMEBASE=1/1000
+START=21733
+END=44100
+title=One application / Four role workspaces
+[CHAPTER]
+TIMEBASE=1/1000
+START=44100
+END=55767
+title=Account setup / Registration
+[CHAPTER]
+TIMEBASE=1/1000
+START=55767
+END=67433
+title=Account setup / Medical information
+[CHAPTER]
+TIMEBASE=1/1000
+START=67433
+END=83133
+title=Built-in demo login / Patient
+[CHAPTER]
+TIMEBASE=1/1000
+START=83133
+END=93500
+title=Patient / Overview
+[CHAPTER]
+TIMEBASE=1/1000
+START=93500
+END=107267
+title=Patient / Medical records
+[CHAPTER]
+TIMEBASE=1/1000
+START=107267
+END=117567
+title=Patient / Access control
+[CHAPTER]
+TIMEBASE=1/1000
+START=117567
+END=127300
+title=Patient / Appointments
+[CHAPTER]
+TIMEBASE=1/1000
+START=127300
+END=137600
+title=Patient / Appointment booking
+[CHAPTER]
+TIMEBASE=1/1000
+START=137600
+END=147400
+title=Patient / Health tracking
+[CHAPTER]
+TIMEBASE=1/1000
+START=147400
+END=157300
+title=Patient / Vaccinations
+[CHAPTER]
+TIMEBASE=1/1000
+START=157300
+END=168533
+title=Patient / Access logs
+[CHAPTER]
+TIMEBASE=1/1000
+START=168533
+END=179633
+title=Patient / Profile
+[CHAPTER]
+TIMEBASE=1/1000
+START=179633
+END=191000
+title=Doctor / Patient and scheduling overview
+[CHAPTER]
+TIMEBASE=1/1000
+START=191000
+END=201233
+title=Doctor / Records
+[CHAPTER]
+TIMEBASE=1/1000
+START=201233
+END=211300
+title=Doctor / Medical records workspace
+[CHAPTER]
+TIMEBASE=1/1000
+START=211300
+END=220533
+title=Doctor / Patients
+[CHAPTER]
+TIMEBASE=1/1000
+START=220533
+END=230933
+title=Doctor / Appointments
+[CHAPTER]
+TIMEBASE=1/1000
+START=230933
+END=241333
+title=Doctor / Profile
+[CHAPTER]
+TIMEBASE=1/1000
+START=241333
+END=252200
+title=Student / Research overview
+[CHAPTER]
+TIMEBASE=1/1000
+START=252200
+END=263333
+title=Student / Datasets
+[CHAPTER]
+TIMEBASE=1/1000
+START=263333
+END=273567
+title=Student / Projects
+[CHAPTER]
+TIMEBASE=1/1000
+START=273567
+END=284767
+title=Student / Analytics
+[CHAPTER]
+TIMEBASE=1/1000
+START=284767
+END=294900
+title=Student / Profile and settings
+[CHAPTER]
+TIMEBASE=1/1000
+START=294900
+END=304433
+title=Student / Settings
+[CHAPTER]
+TIMEBASE=1/1000
+START=304433
+END=314833
+title=Government / Administration overview
+[CHAPTER]
+TIMEBASE=1/1000
+START=314833
+END=323900
+title=Government / Hospitals
+[CHAPTER]
+TIMEBASE=1/1000
+START=323900
+END=334500
+title=Government / Registrations
+[CHAPTER]
+TIMEBASE=1/1000
+START=334500
+END=345033
+title=Government / Demographics
+[CHAPTER]
+TIMEBASE=1/1000
+START=345033
+END=354500
+title=Government / Analytics
+[CHAPTER]
+TIMEBASE=1/1000
+START=354500
+END=365000
+title=Government / Profile
+[CHAPTER]
+TIMEBASE=1/1000
+START=365000
+END=381667
+title=SehatRelay / Capture the original story
+[CHAPTER]
+TIMEBASE=1/1000
+START=381667
+END=401367
+title=Voice entry / Review before insertion
+[CHAPTER]
+TIMEBASE=1/1000
+START=401367
+END=423867
+title=SehatRelay / Document a visit
+[CHAPTER]
+TIMEBASE=1/1000
+START=423867
+END=442600
+title=Text entry / Installed Wispr Flow
+[CHAPTER]
+TIMEBASE=1/1000
+START=442600
+END=463600
+title=SunoSure / Inspect source and missing details
+[CHAPTER]
+TIMEBASE=1/1000
+START=463600
+END=484067
+title=SunoSure / Verify all 12 fields
+[CHAPTER]
+TIMEBASE=1/1000
+START=484067
+END=503600
+title=Referral / Save a server draft
+[CHAPTER]
+TIMEBASE=1/1000
+START=503600
+END=520300
+title=Referral / Explicit submission review
+[CHAPTER]
+TIMEBASE=1/1000
+START=520300
+END=537700
+title=Referral / Submitted and locked for review
+[CHAPTER]
+TIMEBASE=1/1000
+START=537700
+END=553100
+title=Clinician / Open the submitted referral
+[CHAPTER]
+TIMEBASE=1/1000
+START=553100
+END=571467
+title=Clinician / Read the original source
+[CHAPTER]
+TIMEBASE=1/1000
+START=571467
+END=590000
+title=Clinician / Acknowledgement recorded
+[CHAPTER]
+TIMEBASE=1/1000
+START=590000
+END=604667
+title=Clinician / Follow-up status
+[CHAPTER]
+TIMEBASE=1/1000
+START=604667
+END=622133
+title=Referral / Completed timeline
+[CHAPTER]
+TIMEBASE=1/1000
+START=622133
+END=642133
+title=ASHA / Confirm the saved outcome
+[CHAPTER]
+TIMEBASE=1/1000
+START=642133
+END=660933
+title=CareFolio / Voice, review, relay

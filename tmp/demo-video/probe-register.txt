@@ -1,0 +1,25 @@
+CareFolio prototype Use synthetic patient information only.
+CareFolio
+Home
+Voice visits
+Referrals
+Dashboard
+Sign in
+Select User Type
+Patient
+Doctor (Gov Only)
+Government (Gov Only)
+Student
+Create Your Account
+Aadhar Number
+Password
+
+Must be at least 8 characters
+
+Confirm Password
+Send Verification Code
+
+For demonstration purposes:
+
+Skip Verification & Continue
+Voice input

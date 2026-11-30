@@ -1,0 +1,306 @@
+{
+  "short": {
+    "file": "D:\\Scaler Hackathon\\SehatRelay\\output\\video\\SehatRelay_Submission_Demo.mp4",
+    "info": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac"
+        },
+        {
+          "codec_name": "bin_data"
+        }
+      ],
+      "format": {
+        "duration": "174.221000",
+        "size": "7620492"
+      }
+    },
+    "chapters": [
+      {
+        "start": 0,
+        "title": "CareFolio / SehatRelay"
+      },
+      {
+        "start": 12.8,
+        "title": "One application / Four role workspaces"
+      },
+      {
+        "start": 22.933333333333334,
+        "title": "Built-in demo login / Patient"
+      },
+      {
+        "start": 29.53333333333333,
+        "title": "Patient / Medical records"
+      },
+      {
+        "start": 40.699999999999996,
+        "title": "Doctor / Patient and scheduling overview"
+      },
+      {
+        "start": 50.89999999999999,
+        "title": "SehatRelay / Capture the original story"
+      },
+      {
+        "start": 60.633333333333326,
+        "title": "Voice entry / Review before insertion"
+      },
+      {
+        "start": 73.03333333333333,
+        "title": "SehatRelay / Document a visit"
+      },
+      {
+        "start": 84.73333333333333,
+        "title": "SunoSure / Inspect source and missing details"
+      },
+      {
+        "start": 95.76666666666667,
+        "title": "SunoSure / Verify all 12 fields"
+      },
+      {
+        "start": 116.23333333333333,
+        "title": "Referral / Explicit submission review"
+      },
+      {
+        "start": 126.33333333333333,
+        "title": "Referral / Submitted and locked for review"
+      },
+      {
+        "start": 143.73333333333332,
+        "title": "Clinician / Open the submitted referral"
+      },
+      {
+        "start": 151.9333333333333,
+        "title": "Clinician / Acknowledgement recorded"
+      },
+      {
+        "start": 161.16666666666663,
+        "title": "CareFolio / Voice, review, relay"
+      }
+    ]
+  },
+  "full": {
+    "file": "D:\\Scaler Hackathon\\SehatRelay\\output\\video\\CareFolio_Full_Application_Walkthrough.mp4",
+    "info": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac"
+        },
+        {
+          "codec_name": "bin_data"
+        }
+      ],
+      "format": {
+        "duration": "660.953688",
+        "size": "26148250"
+      }
+    },
+    "chapters": [
+      {
+        "start": 0,
+        "title": "CareFolio / SehatRelay"
+      },
+      {
+        "start": 21.733333333333334,
+        "title": "One application / Four role workspaces"
+      },
+      {
+        "start": 44.1,
+        "title": "Account setup / Registration"
+      },
+      {
+        "start": 55.766666666666666,
+        "title": "Account setup / Medical information"
+      },
+      {
+        "start": 67.43333333333334,
+        "title": "Built-in demo login / Patient"
+      },
+      {
+        "start": 83.13333333333334,
+        "title": "Patient / Overview"
+      },
+      {
+        "start": 93.5,
+        "title": "Patient / Medical records"
+      },
+      {
+        "start": 107.26666666666667,
+        "title": "Patient / Access control"
+      },
+      {
+        "start": 117.56666666666666,
+        "title": "Patient / Appointments"
+      },
+      {
+        "start": 127.3,
+        "title": "Patient / Appointment booking"
+      },
+      {
+        "start": 137.6,
+        "title": "Patient / Health tracking"
+      },
+      {
+        "start": 147.4,
+        "title": "Patient / Vaccinations"
+      },
+      {
+        "start": 157.3,
+        "title": "Patient / Access logs"
+      },
+      {
+        "start": 168.53333333333333,
+        "title": "Patient / Profile"
+      },
+      {
+        "start": 179.63333333333333,
+        "title": "Doctor / Patient and scheduling overview"
+      },
+      {
+        "start": 191.0,
+        "title": "Doctor / Records"
+      },
+      {
+        "start": 201.23333333333332,
+        "title": "Doctor / Medical records workspace"
+      },
+      {
+        "start": 211.29999999999998,
+        "title": "Doctor / Patients"
+      },
+      {
+        "start": 220.5333333333333,
+        "title": "Doctor / Appointments"
+      },
+      {
+        "start": 230.9333333333333,
+        "title": "Doctor / Profile"
+      },
+      {
+        "start": 241.33333333333331,
+        "title": "Student / Research overview"
+      },
+      {
+        "start": 252.2,
+        "title": "Student / Datasets"
+      },
+      {
+        "start": 263.3333333333333,
+        "title": "Student / Projects"
+      },
+      {
+        "start": 273.56666666666666,
+        "title": "Student / Analytics"
+      },
+      {
+        "start": 284.76666666666665,
+        "title": "Student / Profile and settings"
+      },
+      {
+        "start": 294.9,
+        "title": "Student / Settings"
+      },
+      {
+        "start": 304.43333333333334,
+        "title": "Government / Administration overview"
+      },
+      {
+        "start": 314.8333333333333,
+        "title": "Government / Hospitals"
+      },
+      {
+        "start": 323.9,
+        "title": "Government / Registrations"
+      },
+      {
+        "start": 334.5,
+        "title": "Government / Demographics"
+      },
+      {
+        "start": 345.03333333333336,
+        "title": "Government / Analytics"
+      },
+      {
+        "start": 354.5,
+        "title": "Government / Profile"
+      },
+      {
+        "start": 365.0,
+        "title": "SehatRelay / Capture the original story"
+      },
+      {
+        "start": 381.6666666666667,
+        "title": "Voice entry / Review before insertion"
+      },
+      {
+        "start": 401.3666666666667,
+        "title": "SehatRelay / Document a visit"
+      },
+      {
+        "start": 423.8666666666667,
+        "title": "Text entry / Installed Wispr Flow"
+      },
+      {
+        "start": 442.6,
+        "title": "SunoSure / Inspect source and missing details"
+      },
+      {
+        "start": 463.6,
+        "title": "SunoSure / Verify all 12 fields"
+      },
+      {
+        "start": 484.06666666666666,
+        "title": "Referral / Save a server draft"
+      },
+      {
+        "start": 503.6,
+        "title": "Referral / Explicit submission review"
+      },
+      {
+        "start": 520.3000000000001,
+        "title": "Referral / Submitted and locked for review"
+      },
+      {
+        "start": 537.7,
+        "title": "Clinician / Open the submitted referral"
+      },
+      {
+        "start": 553.1,
+        "title": "Clinician / Read the original source"
+      },
+      {
+        "start": 571.4666666666667,
+        "title": "Clinician / Acknowledgement recorded"
+      },
+      {
+        "start": 590.0,
+        "title": "Clinician / Follow-up status"
+      },
+      {
+        "start": 604.6666666666666,
+        "title": "Referral / Completed timeline"
+      },
+      {
+        "start": 622.1333333333333,
+        "title": "ASHA / Confirm the saved outcome"
+      },
+      {
+        "start": 642.1333333333333,
+        "title": "CareFolio / Voice, review, relay"
+      }
+    ]
+  }
+}

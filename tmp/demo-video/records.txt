@@ -1,0 +1,65 @@
+CareFolio prototype Use synthetic patient information only.
+CareFolio
+
+VOICE. REVIEW. RELAY.
+
+Overview
+Medical Records
+Access Control
+Appointments
+Access Logs
+Voice visits
+Referrals
+Settings
+Logout
+Synthetic prototype
+Browser microphone available in text fields
+YOUR CAREFOLIO WORKSPACE
+Medical Records
+Voice visit
+John Doe
+3
+Medical Records
+View your complete medical history
+Upload Record
+Include Demo Data
+Seasonal Allergic Rhinitis
+
+Jun 15, 2023 • Dr. Rajesh Kumar
+
+Diagnosis
+Diagnosis
+
+Seasonal Allergic Rhinitis
+
+Prescription
+Cetirizine 10mg - Take once daily for 10 days
+Fluticasone Nasal Spray - Use as directed twice daily
+Clinical Notes
+
+Patient presented with nasal congestion, sneezing, and itchy eyes. Symptoms are consistent with seasonal allergies. Recommended to avoid outdoor activities during high pollen count days.
+
+Documents
+Allergy Test Results
+PDF
+Share
+Download
+Edit
+View Full Record
+Hypertension - Stage 1
+
+May 10, 2023 • Dr. Priya Sharma
+
+Diagnosis
+Annual Physical Examination
+
+Apr 5, 2023 • Dr. Sarah Johnson
+
+Examination
+X-Ray Report
+
+Mar 10, 2023 • Dr. Emily Wong
+
+Imaging
+SOS demo
+Voice input

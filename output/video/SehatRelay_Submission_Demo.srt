@@ -1,0 +1,167 @@
+1
+00:00:00,070 --> 00:00:03,332
+CareFolio brings patient workspaces and SehatRelay referrals together.
+
+2
+00:00:03,332 --> 00:00:05,370
+This is a synthetic-data prototype.
+
+3
+00:00:05,370 --> 00:00:12,302
+We will tour the application, then complete a reviewed handoff from a community worker to a
+clinician.
+
+4
+00:00:12,870 --> 00:00:17,226
+The broader application includes patient, doctor, student and government workspaces.
+
+5
+00:00:17,226 --> 00:00:22,452
+Their existing sample screens sit alongside the new visit and referral experience.
+
+6
+00:00:23,003 --> 00:00:26,901
+The built-in demo login opens role workspaces without a real identity.
+
+7
+00:00:26,901 --> 00:00:29,027
+We start with the patient view.
+
+8
+00:00:29,603 --> 00:00:33,675
+Patients can browse sample medical records, appointments and access controls.
+
+9
+00:00:33,675 --> 00:00:40,190
+These legacy screens are UI examples; their external backend services are not provisioned for
+this demo.
+
+10
+00:00:40,770 --> 00:00:44,378
+The doctor dashboard provides sample patient and scheduling views.
+
+11
+00:00:44,378 --> 00:00:50,392
+Student and government roles add research and reporting screens, with their sample status kept
+explicit.
+
+12
+00:00:50,970 --> 00:00:53,685
+A visit starts with the worker's own words.
+
+13
+00:00:53,685 --> 00:00:56,739
+Load the fictional Tara example or type a narrative.
+
+14
+00:00:56,739 --> 00:01:00,133
+The original text stays editable and travels with the referral.
+
+15
+00:01:00,703 --> 00:01:03,770
+The browser microphone has a transcript-review step.
+
+16
+00:01:03,770 --> 00:01:07,274
+Installed Wispr Flow is a separate text-entry option.
+
+17
+00:01:07,274 --> 00:01:12,530
+This recording shows the controls; actual speech and language quality remain untested.
+
+18
+00:01:13,103 --> 00:01:15,889
+The ASHA demo role prepares the visit.
+
+19
+00:01:15,889 --> 00:01:20,266
+No AI key is configured, so Tara uses predefined sample fields.
+
+20
+00:01:20,266 --> 00:01:24,246
+Other narratives require manual entry or a configured AI provider.
+
+21
+00:01:24,803 --> 00:01:27,617
+SunoSure places the source beside the note.
+
+22
+00:01:27,617 --> 00:01:30,834
+Tara's symptom duration is missing and stays unknown.
+
+23
+00:01:30,834 --> 00:01:35,256
+Every field needs human review, including details that were not provided.
+
+24
+00:01:35,837 --> 00:01:41,097
+We enter Demo PHC as the fictional receiving facility, then check all twelve fields.
+
+25
+00:01:41,097 --> 00:01:44,855
+Empty fields stay unknown and are explicitly reviewed that way.
+
+26
+00:01:44,855 --> 00:01:49,364
+This also illustrates the distinction between source-linked details and manually entered
+information.
+
+27
+00:01:49,364 --> 00:01:55,752
+Changing a field clears its verification, and changing the narrative requires the details to
+be checked again.
+
+28
+00:01:56,303 --> 00:02:02,311
+After reviewing all twelve fields and entering Demo PHC, the worker saves the draft and
+confirms submission.
+
+29
+00:02:02,311 --> 00:02:05,846
+This is a real synthetic record saved through the application.
+
+30
+00:02:06,403 --> 00:02:09,984
+Confirm submission saves the referral and locks further worker edits.
+
+31
+00:02:09,984 --> 00:02:15,714
+The application shows that it was sent for clinician review, and the timeline records the
+transition.
+
+32
+00:02:15,714 --> 00:02:18,937
+The next step is acknowledgement by the receiving clinician.
+
+33
+00:02:18,937 --> 00:02:23,234
+We can open the clinician inbox using the app's explicit demo-role action.
+
+34
+00:02:23,803 --> 00:02:28,007
+The clinician opens the same submitted referral and reviews its source.
+
+35
+00:02:28,007 --> 00:02:31,446
+Demo role switching is separate from production staff authentication.
+
+36
+00:02:32,003 --> 00:02:35,545
+The clinician adds a review note and acknowledges receipt.
+
+37
+00:02:35,545 --> 00:02:40,661
+The timeline records the actor and timestamp, completing the handoff with visible
+confirmation.
+
+38
+00:02:41,237 --> 00:02:43,464
+CareFolio connects the broader workspace.
+
+39
+00:02:43,464 --> 00:02:48,363
+SehatRelay keeps the visit story, human review and clinician acknowledgement together.
+
+40
+00:02:48,363 --> 00:02:53,708
+The next step is supervised workflow testing with frontline workers and clinicians.

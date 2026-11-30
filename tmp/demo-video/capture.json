@@ -1,0 +1,438 @@
+{
+  "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm",
+  "wall_duration": 65.3445880000072,
+  "scenes": [
+    {
+      "id": "01-home",
+      "title": "CareFolio / SehatRelay",
+      "full": "Welcome to CareFolio, with SehatRelay voice visits. This walkthrough covers the application, including patient records, clinician tools, research and administration, followed by a complete visit and referral. Everything shown uses fictional or built-in sample information. This is a prototype, and its legacy integrations have different levels of readiness.",
+      "short": "CareFolio brings patient workspaces and SehatRelay referrals together. This is a synthetic-data prototype. We will tour the application, then complete a reviewed handoff from a community worker to a clinician.",
+      "start": 5.900001269765198e-06,
+      "end": 4.452841599995736,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "02-roles",
+      "title": "One application / Four role workspaces",
+      "full": "The homepage introduces voice entry and links to four role workspaces. Patients can explore records and appointments. Doctors have patient and scheduling views. Student researchers have datasets and projects, while administrators have reporting screens. These role screens contain sample data. The visit and referral workflow can also be explored independently.",
+      "short": "The broader application includes patient, doctor, student and government workspaces. Their existing sample screens sit alongside the new visit and referral experience.",
+      "start": 4.459868899997673,
+      "end": 6.870388499999535,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "03-registration",
+      "title": "Account setup / Registration",
+      "full": "Registration provides patient and student entry points. It includes identity and account fields, but the external verification service is not configured for this recording. We will not enter a real identity or imply that verification succeeded. The application has a separate, clearly labeled demonstration login that we can use for the tour.",
+      "short": "",
+      "start": 6.8717541999940295,
+      "end": 11.2966763000004,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "04-medical-info",
+      "title": "Account setup / Medical information",
+      "full": "The medical information page collects context such as allergies, medications, existing conditions and an emergency contact. The form is shown here without submitting any real information. This walkthrough focuses on the available interface, rather than claiming the unconfigured legacy registration backend is connected.",
+      "short": "",
+      "start": 11.29847609999706,
+      "end": 15.812174999999115,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "05-login",
+      "title": "Built-in demo login / Patient",
+      "full": "On the sign-in page, select a role and use Skip Verification and Login Directly. This is the application's existing demo path. It opens a fictional user workspace without presenting the sign-in as real identity verification. We start with the patient role.",
+      "short": "The built-in demo login opens role workspaces without a real identity. We start with the patient view.",
+      "start": 15.814252899988787,
+      "end": 23.039171099997475,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "06-patient",
+      "title": "Patient / Overview",
+      "full": "The patient overview brings navigation, profile completion, access requests and appointments into one place. Some sections call separate backend services that are not running here, so the profile can report an unavailable-data message. The recording preserves that limitation. We can still inspect the existing records, appointments and other sample interfaces.",
+      "short": "",
+      "start": 23.04052949999459,
+      "end": 27.539051799991284,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "07-records",
+      "title": "Patient / Medical records",
+      "full": "Medical Records displays built-in example entries with dates, clinicians and supporting information. The interface includes record viewing, sharing, downloading, editing and upload controls. The examples are sample content in the existing application. This recording does not add medical records to an external service or treat the example prescriptions as advice.",
+      "short": "Patients can browse sample medical records, appointments and access controls. These legacy screens are UI examples; their external backend services are not provisioned for this demo.",
+      "start": 27.54147679999005,
+      "end": 32.21198500000173,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "08-access",
+      "title": "Patient / Access control",
+      "full": "Access Control provides the patient-facing place to inspect who can view a record and review access requests. We are showing the available prototype screen. We do not approve a real person, share a real record or claim that the legacy access service is active.",
+      "short": "",
+      "start": 32.21427440000116,
+      "end": 36.70117949999985,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "09-appointments",
+      "title": "Patient / Appointments",
+      "full": "The appointments screen separates the available scheduling views and displays built-in example visits. The interface offers booking and appointment actions. These sample bookings are not real reservations. We will also open the booking form to show the intended patient journey without submitting a booking.",
+      "short": "",
+      "start": 36.70365799999854,
+      "end": 41.26236759999301,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "10-booking",
+      "title": "Patient / Appointment booking",
+      "full": "The booking page provides a dedicated form for choosing appointment details. In a connected deployment, this would depend on the appropriate service and real availability. Here we inspect the form only, and do not create an appointment or contact a clinician.",
+      "short": "",
+      "start": 41.26388009999937,
+      "end": 45.63808109999809,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "11-tracking",
+      "title": "Patient / Health tracking",
+      "full": "Health Tracking gives the patient a dedicated screen for reviewing the application's example health information. This is a presentation of the existing interface, not a live monitoring connection. No sensor, clinical measurement or health outcome is inferred by this recording.",
+      "short": "",
+      "start": 45.63899009999295,
+      "end": 49.94529049999255,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "12-vaccinations",
+      "title": "Patient / Vaccinations",
+      "full": "Vaccinations has its own patient page and record controls. Like the other legacy modules, live data depends on backend configuration. The screen is useful for understanding the product scope, but it should not be interpreted as a verified vaccination record or medical recommendation.",
+      "short": "",
+      "start": 49.946090500001446,
+      "end": 54.28884739999194,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "13-logs",
+      "title": "Patient / Access logs",
+      "full": "The logs page is the patient workspace's entry point for reviewing record activity. We show the currently available screen and its sample or unavailable-data state. A production audit trail would need authenticated actors and a connected, authorized backend.",
+      "short": "",
+      "start": 54.2898595000006,
+      "end": 58.60338619998947,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "14-patient-profile",
+      "title": "Patient / Profile",
+      "full": "The patient profile completes this workspace tour. Profile fields and settings are separate from the new synthetic visit session. We have not connected a patient identity provider or submitted profile changes. Next, we switch through the app's demo login to the doctor role.",
+      "short": "",
+      "start": 58.604344099992886,
+      "end": 62.94641249999404,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "15-doctor",
+      "title": "Doctor / Patient and scheduling overview",
+      "full": "The doctor dashboard has patient and appointment views, with controls for reviewing the example caseload and managing a schedule. We entered through the built-in Doctor demo role. Counts and named entries on these legacy screens are sample content, not evidence of active clinicians, patients or healthcare usage.",
+      "short": "The doctor dashboard provides sample patient and scheduling views. Student and government roles add research and reporting screens, with their sample status kept explicit.",
+      "start": 62.947605399996974,
+      "end": 72.42893129998993,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "16-doctor-records",
+      "title": "Doctor / Records",
+      "full": "The clinician records page provides record browsing controls. We can inspect its table and available actions without changing any real record. This legacy dashboard is separate from the SehatRelay clinician inbox, where we will later acknowledge an actual synthetic referral saved by this local application.",
+      "short": "",
+      "start": 72.4308258999954,
+      "end": 76.94427699998778,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "17-doctor-medical",
+      "title": "Doctor / Medical records workspace",
+      "full": "There is also a dedicated medical-records route in the doctor workspace. We include it to show the application's existing module coverage. Any data shown comes from the prototype's configured sample or currently available state. External record integrations were not activated for this recording.",
+      "short": "",
+      "start": 76.94546979998995,
+      "end": 81.32071489999362,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "18-doctor-patients",
+      "title": "Doctor / Patients",
+      "full": "The patients page provides the doctor's patient-list view. It is intended to help browse a caseload and open relevant details. In this demonstration the displayed people and counts are illustrative. No real patient identity is used, and no clinical action is taken.",
+      "short": "",
+      "start": 81.32151299998804,
+      "end": 85.65970039999229,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "19-doctor-appointments",
+      "title": "Doctor / Appointments",
+      "full": "The doctor appointments page complements the patient booking interface. It presents the scheduling side of the prototype. We only browse the available interface, without creating a real booking, opening a meeting with another person or sending an invitation.",
+      "short": "",
+      "start": 85.66022769999108,
+      "end": 90.01663369999733,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "20-doctor-profile",
+      "title": "Doctor / Profile",
+      "full": "The doctor profile page contains the clinician-facing account presentation. The displayed profile is part of the demo experience. The tour now moves to the student workspace through the same labeled demonstration sign-in.",
+      "short": "",
+      "start": 90.01729619999242,
+      "end": 94.32592339999974,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "21-student",
+      "title": "Student / Research overview",
+      "full": "The student workspace introduces research datasets and project activity. This is an existing sample interface within CareFolio. The charts, counts and dataset names shown here are examples, rather than a claim that the application has collected or anonymized real patient information.",
+      "short": "",
+      "start": 94.32668319999357,
+      "end": 103.69490089999454,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "22-datasets",
+      "title": "Student / Datasets",
+      "full": "Datasets has a dedicated browsing screen for the research workflow. Its labels and controls show how a student might locate a relevant dataset. We do not download or distribute any real health dataset during this recording.",
+      "short": "",
+      "start": 103.69570579999709,
+      "end": 108.01162019999174,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "23-projects",
+      "title": "Student / Projects",
+      "full": "Projects provides a separate place for organizing research activity in the sample workspace. We inspect the existing project presentation and navigation. These examples demonstrate the interface and do not represent completed research, institutional approvals or published findings.",
+      "short": "",
+      "start": 108.01234580000164,
+      "end": 112.34230989999196,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "24-student-analytics",
+      "title": "Student / Analytics",
+      "full": "The student analytics screen presents the prototype's research reporting interface. Charts and metrics are illustrative, and should not be read as clinical evidence. This keeps the research role visible without overstating the readiness of its underlying data services.",
+      "short": "",
+      "start": 112.34328180000011,
+      "end": 116.64702799999213,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "25-student-profile",
+      "title": "Student / Profile and settings",
+      "full": "The student profile and settings routes round out the research workspace. We show the profile, then open settings to demonstrate where account preferences live. No security or privacy setting is changed, and no account details are submitted.",
+      "short": "",
+      "start": 116.6477012999967,
+      "end": 120.96025889999873,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "26-student-settings",
+      "title": "Student / Settings",
+      "full": "This is the student settings screen. It is included as part of the complete interface tour. We leave its preferences unchanged and continue to the administrator role.",
+      "short": "",
+      "start": 120.96093819999078,
+      "end": 125.28236709999328,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@4e7141b190592e279ac32375374054ba.webm"
+    },
+    {
+      "id": "27-government",
+      "title": "Government / Administration overview",
+      "full": "The government workspace presents an administration overview, hospital management and registration review. The visible counts are sample reporting. They do not describe actual government operations or deployment. This role is useful for showing the application's intended administrative navigation.",
+      "short": "",
+      "start": 2.4199995095841587e-05,
+      "end": 8.359336299996357,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "28-hospitals",
+      "title": "Government / Hospitals",
+      "full": "Hospitals has a dedicated administration view with browsing and management controls. We inspect the list without adding, approving or changing an institution. The prototype does not verify hospital registration or credentials through this screen recording.",
+      "short": "",
+      "start": 8.360373800009256,
+      "end": 12.71075739999651,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "29-registrations",
+      "title": "Government / Registrations",
+      "full": "Registrations presents the administrator's request-review interface. The entries and statuses are sample content. No professional registration is approved or rejected in this walkthrough.",
+      "short": "",
+      "start": 12.711807200001203,
+      "end": 17.015427400008775,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "30-demographics",
+      "title": "Government / Demographics",
+      "full": "The demographics screen shows the application's sample population reporting interface. The figures are labeled as examples and should not be used as real population or health statistics. We include this view to make the broader product scope clear.",
+      "short": "",
+      "start": 17.017477100001997,
+      "end": 21.345588800002588,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "31-government-analytics",
+      "title": "Government / Analytics",
+      "full": "The government analytics page continues the sample reporting workflow. It demonstrates chart and filter layouts, not a connected public-health dataset. The tour now leaves these legacy role screens and returns to the working synthetic visit and referral journey.",
+      "short": "",
+      "start": 21.346557299999404,
+      "end": 25.65327330000582,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "32-government-profile",
+      "title": "Government / Profile",
+      "full": "The administrator profile is the final role-specific account page in this tour. We leave it unchanged. Next we will create, review, submit and acknowledge a synthetic referral through SehatRelay, using the same fictional narrative throughout.",
+      "short": "",
+      "start": 25.654504999998608,
+      "end": 29.973358400005964,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "33-narrative",
+      "title": "SehatRelay / Capture the original story",
+      "full": "The new visit journey can start directly on the homepage. Load the fictional Tara example into the original narrative field. Typing, pasting and voice text all use this editable field. The story stays in its original wording, and the worker can review it before transferring it to a visit.",
+      "short": "A visit starts with the worker's own words. Load the fictional Tara example or type a narrative. The original text stays editable and travels with the referral.",
+      "start": 29.9743804000027,
+      "end": 36.312126100005116,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "34-voice",
+      "title": "Voice entry / Review before insertion",
+      "full": "The microphone control opens a panel with a target field, recognition language and a review step before insertion. This uses browser speech recognition, and is separate from installed Wispr Flow. We are showing the controls, not claiming a hardware speech test. No microphone recording or invented transcription is used in this video.",
+      "short": "The browser microphone has a transcript-review step. Installed Wispr Flow is a separate text-entry option. This recording shows the controls; actual speech and language quality remain untested.",
+      "start": 36.313167400003294,
+      "end": 40.342405800009146,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@545e87b7d1ded9a5254f205bba4e7720.webm"
+    },
+    {
+      "id": "35-document",
+      "title": "SehatRelay / Document a visit",
+      "full": "Review as a visit transfers the same narrative into the visit workspace. We choose the ASHA demo role. Document, Review with SunoSure, and Referral and timeline make the workflow explicit. General AI extraction needs a configured server-side provider and key. This recording uses the exact predefined Tara sample, rather than pretending a model extracted new information.",
+      "short": "The ASHA demo role prepares the visit. No AI key is configured, so Tara uses predefined sample fields. Other narratives require manual entry or a configured AI provider.",
+      "start": 3.779999678954482e-05,
+      "end": 10.38283020000381,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "36-wispr",
+      "title": "Text entry / Installed Wispr Flow",
+      "full": "Use Wispr Flow focuses the narrative and displays instructions for the installed application. The user starts Flow with their configured shortcut or mobile keyboard. SehatRelay receives the inserted text, and does not start Flow or obtain its audio. We do not simulate an installed-Flow dictation session in this recording.",
+      "short": "",
+      "start": 10.384689600003185,
+      "end": 13.942469300003722,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "37-sunosure",
+      "title": "SunoSure / Inspect source and missing details",
+      "full": "SunoSure keeps the original narrative beside the proposed note. In the Tara sample, reported fatigue and twenty-four weeks of pregnancy have matching source excerpts. Symptom duration was not provided and remains blank. This is a review aid. Exact matching does not establish clinical correctness, and the worker remains responsible for checking each field.",
+      "short": "SunoSure places the source beside the note. Tara's symptom duration is missing and stays unknown. Every field needs human review, including details that were not provided.",
+      "start": 13.943932199996198,
+      "end": 18.775443799997447,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "38-verification",
+      "title": "SunoSure / Verify all 12 fields",
+      "full": "We enter Demo PHC as the fictional receiving facility, then check all twelve fields. Empty fields stay unknown and are explicitly reviewed that way. This also illustrates the distinction between source-linked details and manually entered information. Changing a field clears its verification, and changing the narrative requires the details to be checked again.",
+      "short": "",
+      "start": 18.77663069999835,
+      "end": 24.63716800000111,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "39-draft",
+      "title": "Referral / Save a server draft",
+      "full": "Continue to referral presents the patient identifier, referral reason, receiving facility and review count. Save draft writes the fictional record to this isolated local server store. The timeline begins with a draft entry. This is a real save through the application API, while the local store remains separate from any deployed records.",
+      "short": "",
+      "start": 24.638389700005064,
+      "end": 29.362366100001964,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "40-confirm",
+      "title": "Referral / Explicit submission review",
+      "full": "Review and submit opens a final confirmation with the patient, facility and reason. The worker can keep reviewing or confirm the handoff. Completing the field review and clicking this confirmation are deliberate actions. Speech entry itself never submits a referral or makes a clinical decision.",
+      "short": "After reviewing all twelve fields and entering Demo PHC, the worker saves the draft and confirms submission. This is a real synthetic record saved through the application.",
+      "start": 29.36359860000084,
+      "end": 32.97025470000517,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "41-submitted",
+      "title": "Referral / Submitted and locked for review",
+      "full": "Confirm submission saves the referral and locks further worker edits. The application shows that it was sent for clinician review, and the timeline records the transition. The next step is acknowledgement by the receiving clinician. We can open the clinician inbox using the app's explicit demo-role action.",
+      "short": "",
+      "start": 32.97155480000947,
+      "end": 36.5124155000085,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "42-inbox",
+      "title": "Clinician / Open the submitted referral",
+      "full": "The clinician inbox shows the submitted Tara referral in the same synthetic workspace. This public role switch is a demo mechanism, not production authentication. The clinician can open the handoff, read its source and inspect the reviewed note before recording a review.",
+      "short": "The clinician opens the same submitted referral and reviews its source. Demo role switching is separate from production staff authentication.",
+      "start": 36.513737500004936,
+      "end": 40.00854239999899,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "43-clinician-source",
+      "title": "Clinician / Read the original source",
+      "full": "The receiving clinician sees the original narrative alongside the verified note. This preserves the worker's wording and makes the source available during the handoff. The application does not diagnose, prescribe or decide treatment. A qualified clinician remains responsible for clinical interpretation and any care decisions.",
+      "short": "",
+      "start": 40.00967510000919,
+      "end": 44.217113699996844,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "44-acknowledgement",
+      "title": "Clinician / Acknowledgement recorded",
+      "full": "The clinician enters a review note and selects Acknowledge referral. The API saves the new status, actor and timestamp in the timeline. This completes the core worker-to-clinician handoff. We now have an original story, a reviewed note, an explicit submission and visible confirmation that the clinician received it.",
+      "short": "The clinician adds a review note and acknowledges receipt. The timeline records the actor and timestamp, completing the handoff with visible confirmation.",
+      "start": 44.218256799998926,
+      "end": 48.42614460000186,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "45-followup",
+      "title": "Clinician / Follow-up status",
+      "full": "The clinician can continue with a follow-up note and mark the referral for follow-up. The application records another explicit status transition. These are administrative notes for a fictional demonstration, not patient instructions or treatment recommendations.",
+      "short": "",
+      "start": 48.42733980000776,
+      "end": 51.98749210000096,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "46-closure",
+      "title": "Referral / Completed timeline",
+      "full": "Closing the fictional referral adds the final timeline entry. Draft, submission, acknowledgement, follow-up and closure remain visible as the history of this handoff. The server controls which transitions are allowed. We can return to the worker role and refresh the referral list to confirm the saved outcome.",
+      "short": "",
+      "start": 51.98863570000685,
+      "end": 55.52519729999767,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "47-return",
+      "title": "ASHA / Confirm the saved outcome",
+      "full": "Back in the ASHA demo role, refresh the list. The closed Tara referral is still available in this workspace. The worker can see the outcome without repeating the narrative. Device draft recovery, server saves and a visible status history support this synthetic workflow, while a real deployment still needs production identity and privacy work.",
+      "short": "",
+      "start": 55.526819300008356,
+      "end": 61.04814339999575,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    },
+    {
+      "id": "48-close",
+      "title": "CareFolio / Voice, review, relay",
+      "full": "That completes the application tour and the full synthetic referral journey. CareFolio brings several role workspaces together, while SehatRelay keeps the original visit story, human review and clinician acknowledgement connected. Legacy services, real microphone use and live model quality still need separate validation. The next step is workflow testing with frontline workers and clinicians, using synthetic scenarios before any approved patient pilot.",
+      "short": "CareFolio connects the broader workspace. SehatRelay keeps the visit story, human review and clinician acknowledgement together. The next step is supervised workflow testing with frontline workers and clinicians.",
+      "start": 61.04918299999554,
+      "end": 65.34246270000585,
+      "raw": "D:\\Scaler Hackathon\\SehatRelay\\tmp\\demo-video\\raw\\page@ba898555ca5bb53cfa8f8969f4f9f6da.webm"
+    }
+  ]
+}

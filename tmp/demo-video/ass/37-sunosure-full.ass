@@ -1,0 +1,20 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1600
+PlayResY: 900
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,23,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,-1,0,0,0,100,100,0,0,1,0,0,7,30,30,9,1
+Style: Label,Segoe UI,18,&H00E8CAD4,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,9,30,30,12,1
+Style: Caption,Segoe UI,26,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,2,50,50,12,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:21.00,Title,,0,0,0,,SunoSure / Inspect source and missing details
+Dialogue: 1,0:00:00.00,0:00:21.00,Label,,0,0,0,,Synthetic data / Local demo
+Dialogue: 0,0:00:00.07,0:00:03.54,Caption,,0,0,0,,SunoSure keeps the original narrative beside the proposed note.
+Dialogue: 0,0:00:03.54,0:00:09.32,Caption,,0,0,0,,In the Tara sample, reported fatigue and twenty-four weeks of pregnancy have matching source excerpts.
+Dialogue: 0,0:00:09.32,0:00:12.40,Caption,,0,0,0,,Symptom duration was not provided and remains blank.
+Dialogue: 0,0:00:12.40,0:00:14.33,Caption,,0,0,0,,This is a review aid.
+Dialogue: 0,0:00:14.33,0:00:20.49,Caption,,0,0,0,,Exact matching does not establish clinical correctness, and the worker remains responsible for checking\Neach field.

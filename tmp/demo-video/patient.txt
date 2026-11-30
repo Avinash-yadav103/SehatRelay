@@ -1,0 +1,54 @@
+CareFolio prototype Use synthetic patient information only.
+Voice input
+CareFolio
+
+VOICE. REVIEW. RELAY.
+
+Overview
+Medical Records
+Access Control
+Appointments
+Health Tracking
+Profile
+Voice visits
+Referrals
+Settings
+Logout
+Synthetic prototype
+Browser microphone available in text fields
+YOUR CAREFOLIO WORKSPACE
+Patient Dashboard
+Voice visit
+John Doe
+Welcome to CareFolio
+
+Your secure healthcare records management system
+
+Profile Completeness
+85% Complete
+17/20
+Complete your profile to improve your healthcare experience
+Update Profile
+Access Requests
+Pending
+0
+Approved
+0
+Rejected
+0
+Manage Access
+Upcoming Appointments
+
+No upcoming appointments
+
+View All
+Overview
+Medical Records
+Access Control
+Personal Information
+
+Your information stored in the secure database
+
+Failed to load profile data. Please try again later.
+
+SOS demo

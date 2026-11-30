@@ -1,0 +1,79 @@
+;FFMETADATA1
+title=SehatRelay Submission Demo
+artist=CareFolio / SehatRelay
+comment=Edited local screen capture using synthetic and built-in sample data. English narration uses Microsoft Zira. Some screen states are held for readability.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=12800
+title=CareFolio / SehatRelay
+[CHAPTER]
+TIMEBASE=1/1000
+START=12800
+END=22933
+title=One application / Four role workspaces
+[CHAPTER]
+TIMEBASE=1/1000
+START=22933
+END=29533
+title=Built-in demo login / Patient
+[CHAPTER]
+TIMEBASE=1/1000
+START=29533
+END=40700
+title=Patient / Medical records
+[CHAPTER]
+TIMEBASE=1/1000
+START=40700
+END=50900
+title=Doctor / Patient and scheduling overview
+[CHAPTER]
+TIMEBASE=1/1000
+START=50900
+END=60633
+title=SehatRelay / Capture the original story
+[CHAPTER]
+TIMEBASE=1/1000
+START=60633
+END=73033
+title=Voice entry / Review before insertion
+[CHAPTER]
+TIMEBASE=1/1000
+START=73033
+END=84733
+title=SehatRelay / Document a visit
+[CHAPTER]
+TIMEBASE=1/1000
+START=84733
+END=95767
+title=SunoSure / Inspect source and missing details
+[CHAPTER]
+TIMEBASE=1/1000
+START=95767
+END=116233
+title=SunoSure / Verify all 12 fields
+[CHAPTER]
+TIMEBASE=1/1000
+START=116233
+END=126333
+title=Referral / Explicit submission review
+[CHAPTER]
+TIMEBASE=1/1000
+START=126333
+END=143733
+title=Referral / Submitted and locked for review
+[CHAPTER]
+TIMEBASE=1/1000
+START=143733
+END=151933
+title=Clinician / Open the submitted referral
+[CHAPTER]
+TIMEBASE=1/1000
+START=151933
+END=161167
+title=Clinician / Acknowledgement recorded
+[CHAPTER]
+TIMEBASE=1/1000
+START=161167
+END=174200
+title=CareFolio / Voice, review, relay

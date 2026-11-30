@@ -1,0 +1,44 @@
+[
+  {
+    "id": "01-full-tour",
+    "before": "03-registration",
+    "title": "Full walkthrough / Account setup and patient tools",
+    "frame": "02-roles",
+    "text": "That was the quick overview. Let's now go through the application screen by screen, starting with account setup and the patient workspace."
+  },
+  {
+    "id": "02-doctor",
+    "before": "15-doctor",
+    "title": "Next / The doctor workspace",
+    "frame": "14-patient-profile",
+    "text": "Next, we'll switch to the doctor demo role and look at the patient list, medical records and appointment schedule."
+  },
+  {
+    "id": "03-research",
+    "before": "21-student",
+    "title": "Next / Research tools",
+    "frame": "20-doctor-profile",
+    "text": "Now we'll open the student workspace. This section shows the sample datasets, research projects and analytics screens."
+  },
+  {
+    "id": "04-administration",
+    "before": "27-government",
+    "title": "Next / Administration and reporting",
+    "frame": "26-student-settings",
+    "text": "Let's move to the administrator view. We'll browse hospital management, registration requests and the sample reporting dashboards."
+  },
+  {
+    "id": "05-referral",
+    "before": "33-narrative",
+    "title": "Next / A complete synthetic referral",
+    "frame": "32-government-profile",
+    "text": "Now we'll complete the referral journey. Watch how the original story becomes a reviewed note, then a submitted referral. I'll point out the checks along the way."
+  },
+  {
+    "id": "06-clinician",
+    "before": "42-inbox",
+    "title": "Next / Clinician review and acknowledgement",
+    "frame": "41-submitted",
+    "text": "The referral has been submitted. Next, the clinician will open that same fictional record, review its source and acknowledge receipt."
+  }
+]

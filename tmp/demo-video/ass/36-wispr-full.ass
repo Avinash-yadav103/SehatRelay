@@ -1,0 +1,19 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1600
+PlayResY: 900
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,23,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,-1,0,0,0,100,100,0,0,1,0,0,7,30,30,9,1
+Style: Label,Segoe UI,18,&H00E8CAD4,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,9,30,30,12,1
+Style: Caption,Segoe UI,26,&H00EAF2F6,&H00FFFFFF,&H003C3F16,&H003C3F16,0,0,0,0,100,100,0,0,1,0,0,2,50,50,12,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:18.73,Title,,0,0,0,,Text entry / Installed Wispr Flow
+Dialogue: 1,0:00:00.00,0:00:18.73,Label,,0,0,0,,Synthetic data / Local demo
+Dialogue: 0,0:00:00.07,0:00:04.89,Caption,,0,0,0,,Use Wispr Flow focuses the narrative and displays instructions for the installed application.
+Dialogue: 0,0:00:04.89,0:00:08.96,Caption,,0,0,0,,The user starts Flow with their configured shortcut or mobile keyboard.
+Dialogue: 0,0:00:08.96,0:00:14.15,Caption,,0,0,0,,SehatRelay receives the inserted text, and does not start Flow or obtain its audio.
+Dialogue: 0,0:00:14.15,0:00:18.23,Caption,,0,0,0,,We do not simulate an installed-Flow dictation session in this recording.
